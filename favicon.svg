@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Minderline Software">
+  <rect width="64" height="64" rx="16" fill="#10131A"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <path d="M14.4 46.6V16.2h5.6L32 36.2 44 16.2h5.6v30.4h-5.2V25.4L32 43.6 19.6 25.4v21.2h-5.2Z" fill="#F8FAFC"/>
+  <rect x="15.2" y="50.4" width="33.6" height="2" rx="1" fill="#7B8CFF"/>
+</svg>
