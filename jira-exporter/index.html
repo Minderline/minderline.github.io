@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean Excel + PDF Exporter for Jira – Documentation | Minderline Software</title>
+<meta name="description" content="How to export Jira Cloud issues to Excel, PDF reports, PDF issue reports, Word and client timesheets. Runs on Atlassian, no data leaves Jira.">
+<style>
+  :root { --ink:#1d2430; --soft:#5b6472; --line:#e3e6ea; --accent:#2f5bd3; --bg:#fbfbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:820px; margin:0 auto; padding:48px 24px 80px; }
+  header p { color:var(--soft); margin-top:4px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0; }
+  h2 { font-size:1.35rem; margin:44px 0 8px; padding-top:20px; border-top:1px solid var(--line); }
+  h3 { font-size:1.05rem; margin:24px 0 4px; }
+  a { color:var(--accent); }
+  nav { margin:28px 0 0; padding:16px 20px; background:#fff; border:1px solid var(--line); border-radius:10px; }
+  nav ol { margin:6px 0 0; padding-left:20px; columns:2; column-gap:32px; }
+  .badge { display:inline-block; font-size:.8rem; padding:2px 10px; border-radius:99px; background:#eaf0ff; color:var(--accent); margin-right:6px; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; background:#fff; }
+  th, td { text-align:left; padding:9px 12px; border:1px solid var(--line); vertical-align:top; }
+  th { background:#f3f5f8; font-weight:600; }
+  code { background:#f1f3f6; padding:1px 6px; border-radius:4px; font-size:.92em; }
+  .note { padding:12px 16px; border-left:3px solid var(--accent); background:#fff; border-radius:0 8px 8px 0; }
+  footer { margin-top:56px; color:var(--soft); font-size:.9rem; }
+  @media (max-width:600px) { nav ol { columns:1; } h1 { font-size:1.6rem; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Clean Excel + PDF Exporter for Jira</h1>
+  <p><span class="badge">Runs on Atlassian</span><span class="badge">Read-only</span>Documentation · Minderline Software</p>
+</header>
+
+<p>Export Jira Cloud issues as Excel workbooks, PDF reports, single-issue PDF reports, Word files and client timesheets. Every file is created in your browser. No data leaves your Jira site.</p>
+
+<nav aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#start">Where to find the app</a></li>
+    <li><a href="#issues">Choose issues</a></li>
+    <li><a href="#columns">Columns and custom fields</a></li>
+    <li><a href="#formats">File formats</a></li>
+    <li><a href="#single">Export a single issue</a></li>
+    <li><a href="#timesheet">Client timesheets</a></li>
+    <li><a href="#templates">Templates</a></li>
+    <li><a href="#language">Language</a></li>
+    <li><a href="#data">Data, privacy and permissions</a></li>
+    <li><a href="#limits">Known limits</a></li>
+    <li><a href="#help">Troubleshooting and support</a></li>
+  </ol>
+</nav>
+
+<h2 id="start">1. Where to find the app</h2>
+<table>
+  <tr><th>Place in Jira</th><th>What it does</th></tr>
+  <tr><td><strong>Apps</strong> menu → <em>Clean Excel + PDF Exporter</em></td><td>Export from any project, sprint, saved filter or JQL query.</td></tr>
+  <tr><td>Project sidebar → <em>Excel + PDF Exporter</em></td><td>Same page, already limited to the current project.</td></tr>
+  <tr><td>Issue view → <strong>•••</strong> → <em>Export PDF / Excel</em></td><td>One-click export of the open issue.</td></tr>
+</table>
+
+<h2 id="issues">2. Choose issues</h2>
+<p>Under <strong>Which issues?</strong> pick a <strong>Project</strong>, a <strong>Sprint</strong> or a <strong>Saved filter</strong>, or type a <strong>JQL query</strong>, for example:</p>
+<p><code>project = "PROJ" AND status != Done ORDER BY priority DESC</code></p>
+<p>Click <strong>Load preview</strong>. The preview shows the first matching issues and about how many there are in total. Large exports with more than 1,000 issues are loaded page by page with a progress bar, and you can cancel at any time.</p>
+
+<h2 id="columns">3. Columns and custom fields</h2>
+<p>Under <strong>Columns</strong> choose what goes into the file: key, type, summary, status, priority, assignee, reporter, project, sprint, story points, time spent, estimate, created, updated, due date, resolution, labels, components, fix versions, parent and description.</p>
+<p>Your own Jira fields are listed under <strong>Custom fields from your Jira</strong>. Use <strong>Find a field</strong> to search by name.</p>
+
+<h2 id="formats">4. File formats</h2>
+<table>
+  <tr><th>Format</th><th>Best for</th><th>Options</th></tr>
+  <tr><td><strong>Excel</strong> (.xlsx)</td><td>Filtering and calculating</td><td>Overview sheet with key figures, comments sheet, work log sheet. Print-ready on A4 landscape, dates and numbers are real Excel values.</td></tr>
+  <tr><td><strong>PDF report</strong></td><td>Sharing a list of issues</td><td>Title, company name in the footer, your logo and a colour. Reports with 13 or more columns switch to A3 landscape.</td></tr>
+  <tr><td><strong>PDF issue report</strong></td><td>Sign-off and audit of one issue</td><td>Details, description, comments and work logs of one issue.</td></tr>
+  <tr><td><strong>Word</strong> (.docx)</td><td>Editing before sending</td><td>Issue report and timesheet as Word files.</td></tr>
+</table>
+<p>Choose the format under <strong>Which format?</strong> and click the download button, e.g. <strong>Download Excel file</strong>.</p>
+
+<h2 id="single">5. Export a single issue</h2>
+<p>Open an issue, click <strong>•••</strong> and choose <strong>Export PDF / Excel</strong>. Pick <strong>PDF issue report</strong>, Excel or Word and download the file.</p>
+
+<h2 id="timesheet">6. Client timesheets</h2>
+<p>Open <strong>Timesheet</strong> to turn Jira work logs into a timesheet for your clients:</p>
+<ol>
+  <li>Choose the <strong>Period</strong>: this week, last week, this month, last month, everything or a custom period.</li>
+  <li>Click <strong>Show hours</strong>. Project, sprint and filter from the left side apply here too.</li>
+  <li>Enter the <strong>Client</strong>, an hourly rate and an optional note. Earlier clients can be picked from the list and bring their rate with them.</li>
+  <li>Click <strong>Download timesheet</strong> for a PDF or Word file with totals by person and by issue, the details, and signature fields.</li>
+</ol>
+<p class="note">For your safety the client, rate and note are empty every time you open the timesheet, so nothing goes to the wrong client by accident. A timesheet is not an invoice. Its title always stays “Timesheet”.</p>
+<p>Work logs count by their start time in the chosen time zone. Only work logs you are allowed to see in Jira are included. Hours of people without an hourly rate are shown but not added to the amount.</p>
+
+<h2 id="templates">7. Templates</h2>
+<p>Under <strong>Templates</strong>, give your current selection a name, e.g. “Sprint review”, and click <strong>Save selection as template</strong>. A template remembers the query, columns and format. Templates are stored in your Jira site's app storage (Atlassian Forge storage).</p>
+
+<h2 id="language">8. Language</h2>
+<p>The app opens in your Jira language: German for German, English for every other language. Switch it at the top right under <strong>Language</strong>. Your choice also applies to the PDF, Excel and Word files and their file names. Field values such as status names come unchanged from Jira.</p>
+
+<h2 id="data">9. Data, privacy and permissions</h2>
+<ul>
+  <li><strong>Runs on Atlassian:</strong> the app runs completely on Atlassian Forge. It has no own servers and sends no data outside Atlassian.</li>
+  <li><strong>Files are created in your browser.</strong> Exported files are never uploaded anywhere.</li>
+  <li><strong>Read-only:</strong> the app cannot change, create or delete issues.</li>
+  <li><strong>Stored on your site:</strong> only your templates, in Forge app storage.</li>
+  <li><strong>Stored only in your browser:</strong> client list, hourly rates, company name, logo and colour (browser local storage). Clearing your browser data removes them.</li>
+</ul>
+<table>
+  <tr><th>Permission (scope)</th><th>Why the app needs it</th></tr>
+  <tr><td><code>read:jira-work</code></td><td>Read issues, fields, comments, work logs, projects, sprints and saved filters for the export.</td></tr>
+  <tr><td><code>read:jira-user</code></td><td>Show names of assignees, reporters and authors of comments and work logs.</td></tr>
+  <tr><td><code>storage:app</code></td><td>Save your export templates on your Jira site.</td></tr>
+</table>
+<p>Full privacy policy: <a href="https://minderline.github.io/privacy/">minderline.github.io/privacy</a></p>
+
+<h2 id="limits">10. Known limits</h2>
+<ul>
+  <li>PDF files cannot show Japanese, Chinese or Korean characters yet. Excel and Word can.</li>
+  <li>The app only sees issues and work logs that your Jira account is allowed to see.</li>
+  <li>Logos must be PNG or JPEG images.</li>
+</ul>
+
+<h2 id="help">11. Troubleshooting and support</h2>
+<table>
+  <tr><th>Message</th><th>What to do</th></tr>
+  <tr><td>“Jira does not understand this query”</td><td>Check spelling, field names and quotation marks in your JQL.</td></tr>
+  <tr><td>“You do not have the Jira permission …”</td><td>Ask your Jira admin for access to the project or filter.</td></tr>
+  <tr><td>“Jira is limiting requests right now”</td><td>Wait a moment and try again. Very large exports may need a second try.</td></tr>
+  <tr><td>No issues in the preview</td><td>Change the project, sprint or JQL query.</td></tr>
+</table>
+<p>Still stuck? Contact us on the <a href="https://minderline.github.io/support/">support page</a>. Please include what you clicked, the message you saw and, if possible, a screenshot without confidential data.</p>
+
+<footer>© Minderline Software · <a href="https://minderline.github.io/">minderline.github.io</a> · <a href="https://minderline.github.io/impressum/">Impressum</a> · <a href="https://minderline.github.io/privacy/">Privacy</a> · <a href="https://minderline.github.io/terms/">Terms</a></footer>
+</main>
+</body>
+</html>
