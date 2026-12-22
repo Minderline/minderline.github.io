@@ -3,15 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#FFFFFF" />
-    <title>Minderline Software — Atlassian Forge Apps & Focused B2B Tools</title>
-    <meta name="description" content="Minderline Software builds Clean Excel, PDF & Word Exporter for Jira (Runs on Atlassian), DeckPress for Figma, and local-first WCAG/BFSG accessibility utilities." />
+    <meta name="theme-color" content="#090B10" />
+    <title>Minderline Software — Atlassian Forge Apps &amp; Focused B2B Tools</title>
+    <meta name="description" content="Minderline Software builds Clean Excel, PDF &amp; Word Exporter for Jira (Runs on Atlassian) and DeckPress for Figma. Local-first B2B software made in Germany." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://minderline.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Minderline Software" />
-    <meta property="og:title" content="Minderline Software — Atlassian Forge Apps & Focused B2B Tools" />
-    <meta property="og:description" content="Minderline Software builds Clean Excel, PDF & Word Exporter for Jira (Runs on Atlassian), DeckPress for Figma, and local-first WCAG/BFSG accessibility utilities." />
+    <meta property="og:title" content="Minderline Software — Atlassian Forge Apps &amp; Focused B2B Tools" />
+    <meta property="og:description" content="Minderline Software builds Clean Excel, PDF &amp; Word Exporter for Jira (Runs on Atlassian) and DeckPress for Figma. Local-first B2B software made in Germany." />
     <meta property="og:url" content="https://minderline.com/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/styles.css" />
@@ -21,7 +21,7 @@
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/">
-          <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
             <rect width="64" height="64" rx="16" fill="#0F172A"/>
             <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
             <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
@@ -37,210 +37,430 @@
           <a href="/impressum/">Impressum</a>
           <a class="nav-cta" href="/support/#kontaktformular">Contact</a>
         </nav>
+        <div class="header-mobile-actions">
+          <a class="mobile-cta" href="/support/#kontaktformular">Contact</a>
+          <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
       </div>
     </header>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a href="/#products" aria-current="page">Products</a>
+        <a href="/jira-exporter/">Jira Exporter Docs</a>
+        <a href="/support/">Support &amp; Contact</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; EULA</a>
+        <a href="/impressum/">Impressum</a>
+      </nav>
+    </div>
 
     <main id="content">
-      <section class="hero-band">
-        <div class="wrap hero-grid">
-          <div>
-            <span class="pill pill-emerald"><span class="pill-dot"></span>Atlassian Marketplace Partner · Built in Germany</span>
-            <h1 style="margin-top:16px">Focused B2B software with zero data egress.</h1>
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero-center">
+            <div class="pill-row">
+              <span class="pill pill-emerald"><span class="pill-dot"></span>Runs on Atlassian</span>
+              <span class="pill pill-indigo">Atlassian Verified Partner</span>
+              <span class="pill">Made in Germany · GDPR-First</span>
+            </div>
+            <h1>Clean, client-ready Jira exports — without data ever leaving Atlassian.</h1>
             <p class="lede">
-              Minderline Software builds reliable Jira Cloud Forge apps, design tools,
-              and compliance utilities that run inside your existing workspace — with
-              plain terms and direct engineering support.
+              Minderline Software builds focused B2B tools that run natively inside your workspace.
+              Turn Jira Cloud issues and worklogs into crisp Excel workbooks, branded PDF reports,
+              and Word client timesheets in one click.
             </p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="/jira-exporter/">Jira Exporter Documentation →</a>
-              <a class="btn btn-secondary" href="/support/">Contact Support</a>
-            </div>
-            <div class="hero-meta">
-              <span><strong>Runs on Atlassian</strong> Forge native</span>
-              <span><strong>GDPR-ready</strong> Zero trackers</span>
-              <span><strong>DE &amp; EN</strong> Direct support</span>
+              <a class="btn btn-primary" href="/jira-exporter/">Explore Jira Exporter Docs</a>
+              <a class="btn btn-secondary" href="/support/#kontaktformular">Contact Support</a>
             </div>
           </div>
 
-          <aside class="showcase-card" aria-label="Flagship product">
-            <div class="showcase-head">
-              <span class="pill pill-blue">Runs on Atlassian</span>
-              <span class="pill pill-amber">In review on Atlassian Marketplace</span>
+          <div class="showcase-shell" data-preview-shell>
+          <div class="showcase-chrome">
+            <div class="chrome-left">
+              <div class="traffic-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="chrome-title">Jira Cloud · Clean Excel, PDF &amp; Word Exporter</span>
             </div>
-            <p class="showcase-title">Clean Excel, PDF &amp; Word Exporter for Jira</p>
-            <p class="showcase-sub">
-              Print-ready Excel workbooks, branded PDF reports, single-issue sign-off sheets,
-              Word files, and client timesheets directly from Jira Cloud.
-            </p>
-            <ul class="spec-list">
-              <li><span class="spec-check">✓</span><span><strong>100% Atlassian Forge:</strong> No external servers. Every file is generated in your browser and no data leaves Jira.</span></li>
-              <li><span class="spec-check">✓</span><span><strong>Client Timesheets:</strong> Saved client presets, hourly rates, totals by person &amp; issue, and signature fields.</span></li>
-              <li><span class="spec-check">✓</span><span><strong>Read-only &amp; Bilingual:</strong> Strict read-only Jira scopes, full English &amp; German UI and exports.</span></li>
-            </ul>
-            <div class="showcase-foot">
-              <span><strong>Free up to 10 users</strong> · Transparent Marketplace pricing</span>
-              <a href="/jira-exporter/">Read Docs &amp; FAQ →</a>
+            <span class="chrome-badge"><span class="pill-dot"></span>Runs on Atlassian · Native Forge</span>
+          </div>
+
+          <div class="showcase-tabs-bar">
+            <div class="preview-tabs" role="tablist" aria-label="Export format preview" data-preview-tabs>
+              <button class="preview-tab" type="button" role="tab" id="home-tab-xlsx" aria-controls="home-panel-xlsx" aria-selected="true" tabindex="0">
+                Excel Workbook <span class="tab-ext">.xlsx</span>
+              </button>
+              <button class="preview-tab" type="button" role="tab" id="home-tab-pdf" aria-controls="home-panel-pdf" aria-selected="false" tabindex="-1">
+                Branded PDF Report <span class="tab-ext">.pdf</span>
+              </button>
+              <button class="preview-tab" type="button" role="tab" id="home-tab-docx" aria-controls="home-panel-docx" aria-selected="false" tabindex="-1">
+                Client Timesheet <span class="tab-ext">.docx</span>
+              </button>
             </div>
-          </aside>
+            <div class="showcase-meta">
+              <span>100% browser-generated</span>
+              <span>·</span>
+              <span>Read-only scopes</span>
+            </div>
+          </div>
+
+          <div class="showcase-body">
+            <!-- Panel 1: Excel Workbook -->
+            <div class="preview-panel is-active" id="home-panel-xlsx" role="tabpanel" aria-labelledby="home-tab-xlsx">
+              <div class="xlsx-toolbar">
+                <div class="jql-chip"><strong>JQL</strong> project = "PROD" AND sprint in openSprints() ORDER BY priority DESC</div>
+                <span class="xlsx-export-pill">↓ Download .xlsx · 48 issues</span>
+              </div>
+              <div class="xlsx-table-scroll">
+                <table class="xlsx-table">
+                  <thead>
+                    <tr>
+                      <th>Key</th>
+                      <th>Summary</th>
+                      <th>Status</th>
+                      <th>Assignee</th>
+                      <th style="text-align:right">Time Spent</th>
+                      <th style="text-align:right">Story Pts</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="col-key">PROD-142</td>
+                      <td>OAuth 2.0 SSO callback hardening &amp; audit logs</td>
+                      <td><span class="st-badge st-done">Done</span></td>
+                      <td>M. Weber</td>
+                      <td class="col-num">6.50 h</td>
+                      <td class="col-num">5</td>
+                    </tr>
+                    <tr>
+                      <td class="col-key">PROD-148</td>
+                      <td>Quarterly revenue export templates (DE / EN)</td>
+                      <td><span class="st-badge st-progress">In Progress</span></td>
+                      <td>L. Schneider</td>
+                      <td class="col-num">11.00 h</td>
+                      <td class="col-num">8</td>
+                    </tr>
+                    <tr>
+                      <td class="col-key">PROD-151</td>
+                      <td>Branded PDF executive header &amp; A3 auto-layout</td>
+                      <td><span class="st-badge st-review">In Review</span></td>
+                      <td>K. Hoffmann</td>
+                      <td class="col-num">4.25 h</td>
+                      <td class="col-num">3</td>
+                    </tr>
+                    <tr>
+                      <td class="col-key">PROD-156</td>
+                      <td>Multi-project JQL pagination for 1,000+ issues</td>
+                      <td><span class="st-badge st-done">Done</span></td>
+                      <td>S. Braun</td>
+                      <td class="col-num">8.00 h</td>
+                      <td class="col-num">5</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="xlsx-footer">
+                <div class="sheet-tabs" aria-label="Workbook sheets">
+                  <span class="sheet-tab is-current">Issues</span>
+                  <span class="sheet-tab">Worklogs</span>
+                  <span class="sheet-tab">Summary</span>
+                </div>
+                <span class="formula-pill">SUM(E2:E5) = <strong>29.75 h</strong> · Real numeric cells · A4 print-ready</span>
+              </div>
+            </div>
+
+            <!-- Panel 2: Branded PDF Report -->
+            <div class="preview-panel" id="home-panel-pdf" role="tabpanel" aria-labelledby="home-tab-pdf">
+              <div class="pdf-paper">
+                <div class="pdf-brand-bar">
+                  <div class="pdf-brand-left">
+                    <div class="pdf-logo-box">AC</div>
+                    <div>
+                      <div class="pdf-title-main">Q4 Sprint 24 — Executive Issue Report</div>
+                      <div class="pdf-title-sub">ACME Systems GmbH · Custom brand colour &amp; PNG/JPEG logo</div>
+                    </div>
+                  </div>
+                  <div class="pdf-date">Dec 22, 2026 · A4 Landscape</div>
+                </div>
+                <div class="pdf-content">
+                  <div class="pdf-kpi-grid">
+                    <div class="pdf-kpi">
+                      <div class="pdf-kpi-label">Total Issues</div>
+                      <div class="pdf-kpi-val">48</div>
+                    </div>
+                    <div class="pdf-kpi">
+                      <div class="pdf-kpi-label">Logged Hours</div>
+                      <div class="pdf-kpi-val">142.5 h</div>
+                    </div>
+                    <div class="pdf-kpi">
+                      <div class="pdf-kpi-label">Completed</div>
+                      <div class="pdf-kpi-val">87.5%</div>
+                    </div>
+                  </div>
+                  <div class="pdf-mini-table-wrap">
+                    <table class="pdf-mini-table">
+                      <thead>
+                        <tr>
+                          <th>Key</th>
+                          <th>Issue Summary</th>
+                          <th>Status</th>
+                          <th>Owner</th>
+                          <th style="text-align:right">Logged</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td><strong>PROD-142</strong></td>
+                          <td>OAuth 2.0 SSO callback hardening &amp; audit logs</td>
+                          <td>Done</td>
+                          <td>M. Weber</td>
+                          <td style="text-align:right">6.5 h</td>
+                        </tr>
+                        <tr>
+                          <td><strong>PROD-148</strong></td>
+                          <td>Quarterly revenue export templates (DE / EN)</td>
+                          <td>In Progress</td>
+                          <td>L. Schneider</td>
+                          <td style="text-align:right">11.0 h</td>
+                        </tr>
+                        <tr>
+                          <td><strong>PROD-151</strong></td>
+                          <td>Branded PDF executive header &amp; A3 auto-layout</td>
+                          <td>In Review</td>
+                          <td>K. Hoffmann</td>
+                          <td style="text-align:right">4.25 h</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+                <div class="pdf-footer-strip">
+                  <span>ACME Systems GmbH · Generated locally in browser</span>
+                  <span>Page 1 of 4</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: Client Timesheet (.docx) -->
+            <div class="preview-panel" id="home-panel-docx" role="tabpanel" aria-labelledby="home-tab-docx">
+              <div class="ts-controls">
+                <span class="ts-chip">Client: <strong>Muster GmbH</strong></span>
+                <span class="ts-chip">Rate: <strong>€120 / h</strong></span>
+                <span class="ts-chip">Language: <strong>DE / EN</strong></span>
+                <span class="ts-chip">Period: <strong>Dec 1–22, 2026</strong></span>
+              </div>
+              <div class="ts-doc">
+                <div class="ts-doc-head">
+                  <div>
+                    <div class="ts-doc-title">Timesheet — Muster GmbH (Editable .docx / .pdf)</div>
+                    <div class="ts-doc-sub">Totals by person &amp; issue · Ready for client sign-off</div>
+                  </div>
+                  <span class="xlsx-export-pill">↓ Download .docx</span>
+                </div>
+                <div class="xlsx-table-scroll" style="border:0;border-radius:0">
+                  <table class="xlsx-table" style="min-width:520px">
+                    <thead>
+                      <tr>
+                        <th>Issue</th>
+                        <th>Contributor</th>
+                        <th>Worklog Note</th>
+                        <th style="text-align:right">Hours</th>
+                        <th style="text-align:right">Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="col-key">PROD-142</td>
+                        <td>M. Weber</td>
+                        <td>SSO callback security review &amp; deployment</td>
+                        <td class="col-num">6.50 h</td>
+                        <td class="col-num">€780.00</td>
+                      </tr>
+                      <tr>
+                        <td class="col-key">PROD-148</td>
+                        <td>L. Schneider</td>
+                        <td>Excel &amp; PDF template engine implementation</td>
+                        <td class="col-num">11.00 h</td>
+                        <td class="col-num">€1,320.00</td>
+                      </tr>
+                      <tr>
+                        <td class="col-key">PROD-151</td>
+                        <td>K. Hoffmann</td>
+                        <td>PDF branding header &amp; QA verification</td>
+                        <td class="col-num">4.25 h</td>
+                        <td class="col-num">€510.00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="ts-summary-bar">
+                  <span class="ts-total-label">Total billable worklogs (3 entries · Title stays “Timesheet”, never an invoice)</span>
+                  <span class="ts-total-amount">21.75 h · €2,610.00</span>
+                </div>
+                <div class="ts-sign-row">
+                  <div class="ts-sign-line">Client Approval / Signature</div>
+                  <div class="ts-sign-line">Date &amp; Place</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         </div>
       </section>
 
-      <section class="trust-strip" aria-label="Enterprise trust standards">
-        <div class="wrap trust-grid">
-          <div class="trust-item">
-            <h3>Runs on Atlassian</h3>
-            <p>Native Atlassian Forge architecture with zero external data egress or third-party servers.</p>
-          </div>
-          <div class="trust-item">
-            <h3>Strict Read-Only Access</h3>
-            <p>Only requests the minimum scopes needed to read issues and save your export templates.</p>
-          </div>
-          <div class="trust-item">
-            <h3>Built in the EU (GDPR)</h3>
-            <p>Developed in Germany with local-first processing, zero cookies, and zero behavioral tracking.</p>
-          </div>
-          <div class="trust-item">
-            <h3>Direct Support (DE / EN)</h3>
-            <p>Talk directly to the engineer behind the product. Typical response within 1–2 business days.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="jira-exporter" aria-labelledby="flagship-heading">
+      <section class="section" id="products">
         <div class="wrap">
-          <div class="section-header">
-            <p class="eyebrow">Flagship Product · Jira Cloud</p>
-            <h2 id="flagship-heading">Clean Excel, PDF &amp; Word Exporter for Jira</h2>
+          <div class="section-head">
+            <p class="eyebrow">Products</p>
+            <h2>Focused software crafted for real team workflows.</h2>
             <p>
-              Built for teams, agencies, and project managers who need clean, client-ready
-              exports without sending sensitive Jira data through external cloud converters.
+              No bloat, no external SaaS lock-in, and no data siphoning. Every tool is built to
+              produce cleaner output than the competition right out of the box.
             </p>
           </div>
-          <div class="grid-2">
-            <article class="card">
-              <div class="feature-icon">XLS</div>
-              <h3>Print-Ready Excel Workbooks (.xlsx)</h3>
-              <p>
-                Export filtered issues, sprints, or custom JQL queries with an overview sheet
-                of key figures, dedicated comments and work-log sheets, real Excel dates and
-                numbers, and A4 landscape print layout out of the box.
-              </p>
+
+          <div class="products-grid">
+            <article class="product-card product-card-featured">
+              <div>
+                <div class="pill-row" style="justify-content:flex-start;margin-bottom:4px">
+                  <span class="pill pill-emerald"><span class="pill-dot"></span>Runs on Atlassian</span>
+                  <span class="pill pill-amber"><span class="pill-dot pill-dot-amber"></span>In review on Atlassian Marketplace</span>
+                </div>
+                <h3>Clean Excel, PDF &amp; Word Exporter for Jira</h3>
+                <p>
+                  Native Atlassian Forge app for Jira Cloud. Export projects, sprints, saved filters,
+                  or custom JQL queries as structured Excel workbooks, branded executive PDF reports,
+                  single-issue audit PDFs, and Word client timesheets.
+                </p>
+                <ul class="feature-list">
+                  <li>Real Excel numbers, dates, multi-sheet workbooks (Issues, Worklogs, Summary) &amp; A4 print layout</li>
+                  <li>Branded PDF reports with your logo, brand colour, and automatic A3 switch for wide tables</li>
+                  <li>Client timesheets (.docx &amp; .pdf) with saved client rates, DE/EN output, and signature fields</li>
+                  <li>Read-only Forge scopes (<code>read:jira-work</code>, <code>read:jira-user</code>, <code>storage:app</code>) — zero external servers</li>
+                </ul>
+              </div>
+              <div class="product-footer">
+                <div class="price-tag">
+                  Free up to 10 users
+                  <span>Transparent Marketplace tiers for larger teams</span>
+                </div>
+                <a class="btn btn-primary" href="/jira-exporter/">Read Documentation →</a>
+              </div>
             </article>
-            <article class="card">
-              <div class="feature-icon">PDF</div>
-              <h3>Branded PDF &amp; Single-Issue Reports</h3>
-              <p>
-                Add your company name, logo (PNG/JPEG), and brand color. Wide tables with 13+
-                columns automatically switch to A3 landscape, and single-issue PDFs provide clean
-                sign-off and audit documents in one click.
-              </p>
-            </article>
-            <article class="card">
-              <div class="feature-icon">DOC</div>
-              <h3>Editable Word &amp; Client Timesheets</h3>
-              <p>
-                Turn Jira work logs into structured client timesheets (PDF or Word) with period
-                filters, saved client presets and hourly rates, totals by person and by issue,
-                and signature fields — ready to review or edit before sending.
-              </p>
-            </article>
-            <article class="card">
-              <div class="feature-icon">CFG</div>
-              <h3>Saved Templates &amp; Custom Fields</h3>
-              <p>
-                Search and include any custom field from your Jira site, paginate smoothly across
-                1,000+ issues with a cancelable progress bar, and save recurring setups as
-                templates inside native Atlassian Forge storage.
-              </p>
+
+            <article class="product-card" id="deckpress">
+              <div>
+                <div class="pill-row" style="justify-content:flex-start;margin-bottom:4px">
+                  <span class="pill pill-indigo">Figma Plugin</span>
+                  <span class="pill pill-amber"><span class="pill-dot pill-dot-amber"></span>In review on Figma Community</span>
+                </div>
+                <h3>DeckPress for Figma</h3>
+                <p>
+                  Shrink bloated Figma PDF slide decks down to email-ready size — 100% locally
+                  inside Figma with zero server uploads.
+                </p>
+
+                <div class="deckpress-widget" aria-label="DeckPress PDF compression preview">
+                  <div class="dp-top">
+                    <span class="dp-filename">Q4_Pitch_Deck.pdf</span>
+                    <span class="dp-savings">92% smaller</span>
+                  </div>
+                  <div class="dp-bars">
+                    <div class="dp-bar-row">
+                      <div class="dp-bar-meta">
+                        <span>Figma Default PDF Export</span>
+                        <strong>48.2 MB</strong>
+                      </div>
+                      <div class="dp-track"><div class="dp-fill-before"></div></div>
+                    </div>
+                    <div class="dp-bar-row">
+                      <div class="dp-bar-meta">
+                        <span>DeckPress Optimized PDF</span>
+                        <strong style="color:#6EE7B7">3.8 MB</strong>
+                      </div>
+                      <div class="dp-track"><div class="dp-fill-after"></div></div>
+                    </div>
+                  </div>
+                  <div class="dp-badges">
+                    <span class="dp-badge">Sharp Vectors</span>
+                    <span class="dp-badge">Selectable Text</span>
+                    <span class="dp-badge">100% Local</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="product-footer">
+                <div class="price-tag">
+                  100% Free
+                  <span>No watermark · No account required</span>
+                </div>
+                <a class="btn btn-secondary" href="/support/#deckpress">Support &amp; Info</a>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-alt" id="products" aria-labelledby="products-heading">
+      <section class="section">
         <div class="wrap">
-          <div class="section-header">
-            <p class="eyebrow">Product Suite</p>
-            <h2 id="products-heading">Tools by Minderline Software</h2>
+          <div class="section-head">
+            <p class="eyebrow">Architecture &amp; Trust</p>
+            <h2>Built for enterprise security reviews from day one.</h2>
             <p>
-              Small, focused products designed for clear jobs — each running natively inside
-              its platform or directly in your browser.
+              Security teams should never have to chase third-party sub-processors just to export
+              Jira tickets or compress a slide deck.
             </p>
           </div>
-          <div class="grid-3">
-            <article class="card card-featured">
-              <div class="tool-head">
-                <img class="tool-icon" src="/icons/time.svg" width="44" height="44" alt="" />
-                <span class="tool-platform">Atlassian Marketplace</span>
-              </div>
-              <div style="margin-bottom:12px">
-                <span class="pill pill-blue">Runs on Atlassian · In review</span>
-              </div>
-              <h3>Clean Excel, PDF &amp; Word Exporter for Jira</h3>
-              <p class="tool-benefit">
-                Excel, PDF, Word exports and client timesheets for Jira Cloud — in English and German.
-              </p>
-              <p>
-                Native Forge app with zero external data transfer. Free for teams up to 10 users.
-              </p>
-              <a class="card-link" href="/jira-exporter/">Documentation &amp; FAQ →</a>
-            </article>
 
-            <article class="card">
-              <div class="tool-head">
-                <img class="tool-icon" src="/icons/pdf.svg" width="44" height="44" alt="" />
-                <span class="tool-platform">Figma Community</span>
+          <div class="bento-grid">
+            <div class="bento-card">
+              <div class="bento-icon bento-icon-emerald" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </div>
-              <div style="margin-bottom:12px">
-                <span class="pill">Free · In review</span>
-              </div>
-              <h3>DeckPress</h3>
-              <p class="tool-benefit">
-                Compress Figma PDF presentation decks so client shares stay fast and lightweight.
-              </p>
-              <p>
-                A free Figma plugin that reduces presentation PDF file size directly inside
-                your existing design workflow, with no external upload required.
-              </p>
-              <a class="card-link" href="/support/#deckpress">Support &amp; Info →</a>
-            </article>
+              <h3>Runs on Atlassian</h3>
+              <p>Hosted natively on Atlassian Forge. Zero external backend servers, zero egress, full data residency alignment.</p>
+            </div>
 
-            <article class="card">
-              <div class="tool-head">
-                <img class="tool-icon" src="/icons/audit.svg" width="44" height="44" alt="" />
-                <span class="tool-platform">Web &amp; Chrome Web Store</span>
+            <div class="bento-card">
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
               </div>
-              <div style="margin-bottom:12px">
-                <span class="pill pill-emerald">BFSG-Check live · Extension soon</span>
+              <h3>Read-Only Scopes</h3>
+              <p>Minimal permissions only. Our Jira Exporter cannot modify, create, or delete your issues or workflows.</p>
+            </div>
+
+            <div class="bento-card">
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
               </div>
-              <h3>Barrierebericht &amp; Free BFSG-Check</h3>
-              <p class="tool-benefit">
-                Local WCAG 2.2 &amp; BFSG accessibility checks with branded agency reports.
-              </p>
-              <p lang="de" class="tool-note">
-                <strong>Hinweis:</strong> Automatisierter technischer Vorab-Check – ersetzt keine
-                rechtliche Prüfung oder offizielle Barrierefreiheits-Zertifizierung nach
-                BFSG/BITV/WCAG. Keine Rechtsberatung.
-              </p>
-              <a class="card-link" href="/bfsg-check/">Try the free BFSG-Check →</a>
-            </article>
+              <h3>Browser-Generated Files</h3>
+              <p>Every Excel, PDF, and Word document is assembled locally in your browser — never uploaded to third-party renderers.</p>
+            </div>
+
+            <div class="bento-card">
+              <div class="bento-icon bento-icon-emerald" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <h3>German B2B Vendor</h3>
+              <p>Published by Minderline Software (Denis Minderlein, Einzelunternehmen) with GDPR-compliant support in DE &amp; EN.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="contact" aria-labelledby="contact-heading">
+      <section class="section">
         <div class="wrap">
-          <div class="cta-panel">
-            <div>
-              <h2 id="contact-heading">Questions, security reviews, or enterprise support?</h2>
-              <p>
-                Reach us directly at <a href="mailto:support@minderline.com" style="color:#93c5fd">support@minderline.com</a>
-                or use our support portal. We typically respond within 1–2 business days (Mon–Fri, CET) in English or German.
-              </p>
-            </div>
+          <div class="cta-band">
+            <p class="eyebrow">Direct Vendor Support</p>
+            <h2>Questions, security questionnaires, or feature requests?</h2>
+            <p>
+              Reach us directly in German or English at <a href="mailto:support@minderline.com">support@minderline.com</a>.
+              We typically respond within 1–2 business days (Mon–Fri, CET).
+            </p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="/support/#kontaktformular">Open Support Form</a>
-              <a class="btn btn-secondary" href="mailto:support@minderline.com">Email Support</a>
+              <a class="btn btn-primary" href="/support/#kontaktformular">Open Support Portal</a>
+              <a class="btn btn-secondary" href="/jira-exporter/">Jira Exporter Documentation</a>
             </div>
           </div>
         </div>
@@ -252,51 +472,42 @@
         <div class="footer-grid">
           <div>
             <p class="footer-brand">
-              <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-            <rect width="64" height="64" rx="16" fill="#0F172A"/>
-            <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
-            <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
-          </svg>
-              Minderline Software
+              <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true" style="border-radius:7px;box-shadow:0 0 0 1px rgba(255,255,255,0.12)">
+              <rect width="64" height="64" rx="16" fill="#0F172A"/>
+              <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
+              <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
+            </svg>
+              <span>Minderline Software</span>
             </p>
             <p class="footer-desc">
-              Independent European B2B software studio building Atlassian Forge apps,
-              design plugins, and local-first compliance utilities.
+              Focused Atlassian Forge apps and local-first B2B tools built in Germany.
+              Zero external servers, zero trackers, zero cookies.
             </p>
-            <p style="margin:0"><a href="mailto:support@minderline.com">support@minderline.com</a></p>
           </div>
           <div class="footer-col">
             <h4>Products</h4>
             <ul>
               <li><a href="/jira-exporter/">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
-              <li><a href="/#products">DeckPress for Figma</a></li>
-              <li><a href="/#products">Barrierebericht (Chrome)</a></li>
-              <li><a href="/bfsg-check/">Free BFSG-Check</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Resources</h4>
-            <ul>
-              <li><a href="/jira-exporter/">Documentation &amp; FAQ</a></li>
+              <li><a href="/#deckpress">DeckPress for Figma</a></li>
               <li><a href="/support/">Support Portal</a></li>
-              <li><a href="/support/#kontaktformular">Contact Form</a></li>
-              <li><a href="/jira-exporter/#data">Security &amp; Permissions</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Legal</h4>
+            <h4>Legal &amp; Contact</h4>
             <ul>
               <li><a href="/privacy/">Privacy Policy</a></li>
               <li><a href="/terms/">Terms &amp; EULA</a></li>
               <li><a href="/impressum/">Impressum</a></li>
+              <li><a href="mailto:support@minderline.com">support@minderline.com</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© 2026 Minderline Software · Denis Minderlein (Einzelunternehmen) · Germany</span>
-          <span>Zero trackers · Zero cookies · Built in the EU</span>
+          <span>© 2026 Minderline Software — Denis Minderlein</span>
+          <span>Made in Germany · Zero cookies &amp; zero trackers</span>
         </div>
       </div>
     </footer>
+    <script src="/site.js"></script>
   </body>
 </html>

@@ -3,32 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="theme-color" content="#090B10" />
     <title>Impressum — Minderline Software</title>
-    <meta name="description" content="Impressum gemäß § 5 DDG für Minderline Software, Denis Minderlein." />
+    <meta name="description" content="Impressum gemäß § 5 DDG für Minderline Software — Denis Minderlein." />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://minderline.com/impressum/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Minderline Software" />
-    <meta property="og:title" content="Impressum — Minderline Software" />
-    <meta property="og:description" content="Impressum gemäß § 5 DDG für Minderline Software, Denis Minderlein." />
-    <meta property="og:url" content="https://minderline.com/impressum/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#content">Zum Inhalt springen</a>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/">
-          <svg class="brand-mark" viewBox="0 0 64 64" width="32" height="32" aria-hidden="true">
+          <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
             <rect width="64" height="64" rx="16" fill="#0F172A"/>
             <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
             <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
           </svg>
           <span>Minderline Software</span>
         </a>
-        <nav class="nav" aria-label="Hauptnavigation">
+        <nav class="nav" aria-label="Primary">
           <a href="/#products">Products</a>
           <a href="/jira-exporter/">Jira Exporter Docs</a>
           <a href="/support/">Support</a>
@@ -37,8 +32,24 @@
           <a href="/impressum/" aria-current="page">Impressum</a>
           <a class="nav-cta" href="/support/#kontaktformular">Contact</a>
         </nav>
+        <div class="header-mobile-actions">
+          <a class="mobile-cta" href="/support/#kontaktformular">Contact</a>
+          <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+          </button>
+        </div>
       </div>
     </header>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <a href="/#products">Products</a>
+        <a href="/jira-exporter/">Jira Exporter Docs</a>
+        <a href="/support/">Support &amp; Contact</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; EULA</a>
+        <a href="/impressum/" aria-current="page">Impressum</a>
+      </nav>
+    </div>
 
     <main id="content">
       <section class="page-hero">
@@ -99,51 +110,42 @@
         <div class="footer-grid">
           <div>
             <p class="footer-brand">
-              <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-            <rect width="64" height="64" rx="16" fill="#0F172A"/>
-            <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
-            <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
-          </svg>
-              Minderline Software
+              <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden="true" style="border-radius:7px;box-shadow:0 0 0 1px rgba(255,255,255,0.12)">
+              <rect width="64" height="64" rx="16" fill="#0F172A"/>
+              <path d="M15 45.8V17.2h5.2L32 35.8 43.8 17.2H49v28.6h-4.8V25.8L32 42.8 19.8 25.8v20H15Z" fill="#F8FAFC"/>
+              <rect x="16" y="50.1" width="32" height="2" rx="1" fill="#3B82F6"/>
+            </svg>
+              <span>Minderline Software</span>
             </p>
             <p class="footer-desc">
-              Independent European B2B software studio building Atlassian Forge apps,
-              design plugins, and local-first compliance utilities.
+              Focused Atlassian Forge apps and local-first B2B tools built in Germany.
+              Zero external servers, zero trackers, zero cookies.
             </p>
-            <p style="margin:0"><a href="mailto:support@minderline.com">support@minderline.com</a></p>
           </div>
           <div class="footer-col">
             <h4>Products</h4>
             <ul>
               <li><a href="/jira-exporter/">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
-              <li><a href="/#products">DeckPress for Figma</a></li>
-              <li><a href="/#products">Barrierebericht (Chrome)</a></li>
-              <li><a href="/bfsg-check/">Free BFSG-Check</a></li>
-            </ul>
-          </div>
-          <div class="footer-col">
-            <h4>Resources</h4>
-            <ul>
-              <li><a href="/jira-exporter/">Documentation &amp; FAQ</a></li>
+              <li><a href="/#deckpress">DeckPress for Figma</a></li>
               <li><a href="/support/">Support Portal</a></li>
-              <li><a href="/support/#kontaktformular">Contact Form</a></li>
-              <li><a href="/jira-exporter/#data">Security &amp; Permissions</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Legal</h4>
+            <h4>Legal &amp; Contact</h4>
             <ul>
               <li><a href="/privacy/">Privacy Policy</a></li>
               <li><a href="/terms/">Terms &amp; EULA</a></li>
               <li><a href="/impressum/">Impressum</a></li>
+              <li><a href="mailto:support@minderline.com">support@minderline.com</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© 2026 Minderline Software · Denis Minderlein (Einzelunternehmen) · Germany</span>
-          <span>Zero trackers · Zero cookies · Built in the EU</span>
+          <span>© 2026 Minderline Software — Denis Minderlein</span>
+          <span>Made in Germany · Zero cookies &amp; zero trackers</span>
         </div>
       </div>
     </footer>
+    <script src="/site.js"></script>
   </body>
 </html>
