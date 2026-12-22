@@ -24,16 +24,24 @@
           <span>Minderline Software</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <a href="/#products">Products</a>
-          <a href="/jira-exporter/">Jira Exporter Docs</a>
-          <a href="/support/">Support</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/" aria-current="page">Terms</a>
-          <a href="/impressum/">Impressum</a>
-          <a class="nav-cta" href="/support/#kontaktformular">Contact</a>
+          <a href="/#products" data-i18n="nav.products">Products</a>
+          <a href="/jira-exporter/" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+          <a href="/support/" data-i18n="nav.support">Support</a>
+          <a href="/privacy/" data-i18n="nav.privacy">Privacy</a>
+          <a href="/terms/" aria-current="page" data-i18n="nav.terms">Terms</a>
+          <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="nav-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
         </nav>
         <div class="header-mobile-actions">
-          <a class="mobile-cta" href="/support/#kontaktformular">Contact</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="mobile-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
           <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
           </button>
@@ -42,21 +50,21 @@
     </header>
     <div class="mobile-drawer" data-mobile-drawer>
       <nav aria-label="Mobile navigation">
-        <a href="/#products">Products</a>
-        <a href="/jira-exporter/">Jira Exporter Docs</a>
-        <a href="/support/">Support &amp; Contact</a>
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/terms/" aria-current="page">Terms &amp; EULA</a>
-        <a href="/impressum/">Impressum</a>
+        <a href="/#products" data-i18n="nav.products">Products</a>
+        <a href="/jira-exporter/" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+        <a href="/support/" data-i18n="nav.supportContact">Support &amp; Contact</a>
+        <a href="/privacy/" data-i18n="nav.privacyFull">Privacy Policy</a>
+        <a href="/terms/" aria-current="page" data-i18n="nav.termsFull">Terms &amp; EULA</a>
+        <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
       </nav>
     </div>
 
     <main id="content">
       <section class="page-hero">
         <div class="wrap">
-          <p class="eyebrow">Legal · B2B Terms &amp; EULA</p>
-          <h1>Terms of Service, EULA &amp; Refund Policy</h1>
-          <p class="lede">
+          <p class="eyebrow" data-i18n="terms.eyebrow">Legal · B2B Terms &amp; EULA</p>
+          <h1 data-i18n="terms.h1">Terms of Service, EULA &amp; Refund Policy</h1>
+          <p class="lede" data-i18n="terms.lede">
             Plain commercial terms for Minderline Software apps, Atlassian Marketplace add-ons,
             and free utilities.
           </p>
@@ -65,27 +73,27 @@
 
       <div class="wrap doc-shell">
         <aside class="doc-sidebar" aria-label="Terms sections">
-          <p class="doc-sidebar-title">Sections</p>
+          <p class="doc-sidebar-title" data-i18n="terms.tocTitle">Sections</p>
           <ol class="doc-toc">
-            <li><a href="#scope">1. Scope &amp; Marketplace EULA</a></li>
-            <li><a href="#license">2. License</a></li>
-            <li><a href="#free-tools">3. Free Tools &amp; Pre-Checks</a></li>
-            <li><a href="#warranty">4. Warranty &amp; Liability</a></li>
-            <li><a href="#refunds">5. Refunds</a></li>
-            <li><a href="#support">6. Support</a></li>
+            <li><a href="#scope" data-i18n="terms.toc1">1. Scope &amp; Marketplace EULA</a></li>
+            <li><a href="#license" data-i18n="terms.toc2">2. License</a></li>
+            <li><a href="#free-tools" data-i18n="terms.toc3">3. Free Tools &amp; Pre-Checks</a></li>
+            <li><a href="#warranty" data-i18n="terms.toc4">4. Warranty &amp; Liability</a></li>
+            <li><a href="#refunds" data-i18n="terms.toc5">5. Refunds</a></li>
+            <li><a href="#support" data-i18n="terms.toc6">6. Support</a></li>
           </ol>
         </aside>
 
         <article class="prose">
           <div class="info-box">
-            <p><strong>Last updated:</strong> December 22, 2026</p>
-            <p><strong>Publisher:</strong> Minderline Software — Denis Minderlein (Einzelunternehmen), Germany</p>
-            <p><strong>Support:</strong> <a href="mailto:support@minderline.com">support@minderline.com</a></p>
-            <p><strong>Website:</strong> <a href="https://minderline.com/">https://minderline.com</a></p>
+            <p data-i18n-html="terms.metaDate"><strong>Last updated:</strong> December 22, 2026</p>
+            <p data-i18n-html="terms.metaPub"><strong>Publisher:</strong> Minderline Software — Denis Minderlein (Einzelunternehmen), Germany</p>
+            <p data-i18n-html="terms.metaSupport"><strong>Support:</strong> <a href="mailto:support@minderline.com">support@minderline.com</a></p>
+            <p data-i18n-html="terms.metaWeb"><strong>Website:</strong> <a href="https://minderline.com/">https://minderline.com</a></p>
           </div>
 
-          <h2 id="scope">1. Scope &amp; Atlassian Marketplace EULA</h2>
-          <p>
+          <h2 id="scope" data-i18n="terms.s1h">1. Scope &amp; Atlassian Marketplace EULA</h2>
+          <p data-i18n-html="terms.s1p">
             These terms govern the use of software products published by Minderline Software
             (including Atlassian Forge apps, Figma plugins, browser extensions, and web utilities).
             For apps purchased or installed through the <strong>Atlassian Marketplace</strong>
@@ -95,30 +103,30 @@
             billing or licensing, the marketplace terms take precedence.
           </p>
 
-          <h2 id="license">2. License</h2>
-          <p>
+          <h2 id="license" data-i18n="terms.s2h">2. License</h2>
+          <p data-i18n="terms.s2p">
             Each paid license grants you a non-exclusive, non-transferable right to
             use the software according to the selected tier (personal, seat-based, or
             organization-wide as stated on the product listing). You may not reverse-engineer,
             redistribute, or resell the software except as permitted by mandatory applicable law.
           </p>
 
-          <h2 id="free-tools">3. Free Tools &amp; Pre-Checks</h2>
-          <p>
+          <h2 id="free-tools" data-i18n="terms.s3h">3. Free Tools &amp; Pre-Checks</h2>
+          <p data-i18n-html="terms.s3p">
             Free products and web utilities (such as <em>DeckPress</em> for Figma and the free
             <em>BFSG-Check</em> at <a href="https://minderline.com/bfsg-check/">minderline.com/bfsg-check</a>)
             are provided as technical helpers. Automated accessibility checks do not replace a
             manual audit, official certification, or legal advice under BFSG, BITV, or WCAG.
           </p>
 
-          <h2 id="warranty">4. Warranty &amp; Liability</h2>
-          <p>
+          <h2 id="warranty" data-i18n="terms.s4h">4. Warranty &amp; Liability</h2>
+          <p data-i18n="terms.s4p1">
             Our tools are aimed at businesses (B2B, entrepreneurs within the meaning of
             § 14 BGB). They assist with technical workflows (e.g., accessibility checks,
             exports, time tracking) and do not constitute legal, tax, or compliance advice.
             Statutory warranty rights apply.
           </p>
-          <p>
+          <p data-i18n="terms.s4p2">
             We are liable without limitation for intent and gross negligence, for injury
             to life, body, or health, under the German Product Liability Act, and where we
             have given a guarantee. In cases of slight negligence, we are liable only for
@@ -127,13 +135,13 @@
             regularly rely), limited to the foreseeable damage typical for this type of
             contract. Otherwise, liability for slight negligence is excluded.
           </p>
-          <p>
+          <p data-i18n="terms.s4p3">
             These terms are governed by the laws of the Federal Republic of Germany,
             excluding the UN Convention on Contracts for the International Sale of Goods.
           </p>
 
-          <h2 id="refunds">5. Refunds</h2>
-          <p>
+          <h2 id="refunds" data-i18n="terms.s5h">5. Refunds</h2>
+          <p data-i18n-html="terms.s5p">
             Unless a marketplace's own refund policy applies (Atlassian Marketplace,
             Chrome Web Store, Figma Community), we offer a straightforward 14-day
             refund window if the tool does not work as described. Email
@@ -141,8 +149,8 @@
             with your order ID.
           </p>
 
-          <h2 id="support">6. Support</h2>
-          <p>
+          <h2 id="support" data-i18n="terms.s6h">6. Support</h2>
+          <p data-i18n-html="terms.s6p">
             For bug reports, security questionnaires, or license questions, email
             <a href="mailto:support@minderline.com">support@minderline.com</a> or use our
             <a href="/support/">Support Portal</a> with the product name, version, and a short
@@ -164,35 +172,36 @@
             </svg>
               <span>Minderline Software</span>
             </p>
-            <p class="footer-desc">
+            <p class="footer-desc" data-i18n="footer.desc">
               Focused Atlassian Forge apps and local-first B2B tools built in Germany.
               Zero external servers, zero trackers, zero cookies.
             </p>
           </div>
           <div class="footer-col">
-            <h4>Products</h4>
+            <h4 data-i18n="footer.colProducts">Products</h4>
             <ul>
-              <li><a href="/jira-exporter/">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
-              <li><a href="/#deckpress">DeckPress for Figma</a></li>
-              <li><a href="/support/">Support Portal</a></li>
+              <li><a href="/jira-exporter/" data-i18n="footer.jiraProduct">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
+              <li><a href="/#deckpress" data-i18n="footer.deckpress">DeckPress for Figma</a></li>
+              <li><a href="/support/" data-i18n="footer.supportPortal">Support Portal</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Legal &amp; Contact</h4>
+            <h4 data-i18n="footer.colLegal">Legal &amp; Contact</h4>
             <ul>
-              <li><a href="/privacy/">Privacy Policy</a></li>
-              <li><a href="/terms/">Terms &amp; EULA</a></li>
-              <li><a href="/impressum/">Impressum</a></li>
+              <li><a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a></li>
+              <li><a href="/terms/" data-i18n="footer.terms">Terms &amp; EULA</a></li>
+              <li><a href="/impressum/" data-i18n="footer.impressum">Impressum</a></li>
               <li><a href="mailto:support@minderline.com">support@minderline.com</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
           <span>© 2026 Minderline Software — Denis Minderlein</span>
-          <span>Made in Germany · Zero cookies &amp; zero trackers</span>
+          <span data-i18n="footer.madeIn">Made in Germany · Zero cookies &amp; zero trackers</span>
         </div>
       </div>
     </footer>
+    <script src="/i18n.js"></script>
     <script src="/site.js"></script>
   </body>
 </html>

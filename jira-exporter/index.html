@@ -29,16 +29,24 @@
           <span>Minderline Software</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <a href="/#products">Products</a>
-          <a href="/jira-exporter/" aria-current="page">Jira Exporter Docs</a>
-          <a href="/support/">Support</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="/impressum/">Impressum</a>
-          <a class="nav-cta" href="/support/#kontaktformular">Contact</a>
+          <a href="/#products" data-i18n="nav.products">Products</a>
+          <a href="/jira-exporter/" aria-current="page" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+          <a href="/support/" data-i18n="nav.support">Support</a>
+          <a href="/privacy/" data-i18n="nav.privacy">Privacy</a>
+          <a href="/terms/" data-i18n="nav.terms">Terms</a>
+          <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="nav-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
         </nav>
         <div class="header-mobile-actions">
-          <a class="mobile-cta" href="/support/#kontaktformular">Contact</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="mobile-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
           <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
           </button>
@@ -47,12 +55,12 @@
     </header>
     <div class="mobile-drawer" data-mobile-drawer>
       <nav aria-label="Mobile navigation">
-        <a href="/#products">Products</a>
-        <a href="/jira-exporter/" aria-current="page">Jira Exporter Docs</a>
-        <a href="/support/">Support &amp; Contact</a>
-        <a href="/privacy/">Privacy Policy</a>
-        <a href="/terms/">Terms &amp; EULA</a>
-        <a href="/impressum/">Impressum</a>
+        <a href="/#products" data-i18n="nav.products">Products</a>
+        <a href="/jira-exporter/" aria-current="page" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+        <a href="/support/" data-i18n="nav.supportContact">Support &amp; Contact</a>
+        <a href="/privacy/" data-i18n="nav.privacyFull">Privacy Policy</a>
+        <a href="/terms/" data-i18n="nav.termsFull">Terms &amp; EULA</a>
+        <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
       </nav>
     </div>
 
@@ -60,12 +68,12 @@
       <section class="page-hero">
         <div class="wrap">
           <div class="pill-row" style="justify-content:flex-start;margin-bottom:14px">
-            <span class="pill pill-emerald"><span class="pill-dot"></span>Runs on Atlassian</span>
-            <span class="pill pill-blue">Read-Only Forge App</span>
-            <span class="pill">English &amp; German</span>
+            <span class="pill pill-emerald" data-i18n-html="home.pillRuns"><span class="pill-dot"></span>Runs on Atlassian</span>
+            <span class="pill pill-blue" data-i18n="jira.pillReadOnly">Read-Only Forge App</span>
+            <span class="pill" data-i18n="jira.pillLang">English &amp; German</span>
           </div>
           <h1>Clean Excel, PDF &amp; Word Exporter for Jira</h1>
-          <p class="lede">
+          <p class="lede" data-i18n="jira.heroLede">
             Export Jira Cloud issues as Excel workbooks, branded PDF reports, single-issue PDF
             reports, Word files, and client timesheets. Every file is created in your browser —
             no data ever leaves your Jira site.
@@ -79,27 +87,27 @@
           <div class="showcase-chrome">
             <div class="chrome-left">
               <div class="traffic-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="chrome-title">Jira Cloud · Clean Excel, PDF &amp; Word Exporter</span>
+              <span class="chrome-title" data-i18n="preview.chromeTitle">Jira Cloud · Clean Excel, PDF &amp; Word Exporter</span>
             </div>
-            <span class="chrome-badge"><span class="pill-dot"></span>Runs on Atlassian · Native Forge</span>
+            <span class="chrome-badge"><span class="pill-dot"></span><span data-i18n="preview.chromeBadge">Runs on Atlassian · Native Forge</span></span>
           </div>
 
           <div class="showcase-tabs-bar">
             <div class="preview-tabs" role="tablist" aria-label="Export format preview" data-preview-tabs>
-              <button class="preview-tab" type="button" role="tab" id="docs-tab-xlsx" aria-controls="docs-panel-xlsx" aria-selected="true" tabindex="0">
+              <button class="preview-tab" type="button" role="tab" id="docs-tab-xlsx" aria-controls="docs-panel-xlsx" aria-selected="true" tabindex="0" data-i18n-html="preview.tabXlsx">
                 Excel Workbook <span class="tab-ext">.xlsx</span>
               </button>
-              <button class="preview-tab" type="button" role="tab" id="docs-tab-pdf" aria-controls="docs-panel-pdf" aria-selected="false" tabindex="-1">
+              <button class="preview-tab" type="button" role="tab" id="docs-tab-pdf" aria-controls="docs-panel-pdf" aria-selected="false" tabindex="-1" data-i18n-html="preview.tabPdf">
                 Branded PDF Report <span class="tab-ext">.pdf</span>
               </button>
-              <button class="preview-tab" type="button" role="tab" id="docs-tab-docx" aria-controls="docs-panel-docx" aria-selected="false" tabindex="-1">
+              <button class="preview-tab" type="button" role="tab" id="docs-tab-docx" aria-controls="docs-panel-docx" aria-selected="false" tabindex="-1" data-i18n-html="preview.tabDocx">
                 Client Timesheet <span class="tab-ext">.docx</span>
               </button>
             </div>
             <div class="showcase-meta">
-              <span>100% browser-generated</span>
+              <span data-i18n="preview.metaBrowser">100% browser-generated</span>
               <span>·</span>
-              <span>Read-only scopes</span>
+              <span data-i18n="preview.metaScopes">Read-only scopes</span>
             </div>
           </div>
 
@@ -108,49 +116,49 @@
             <div class="preview-panel is-active" id="docs-panel-xlsx" role="tabpanel" aria-labelledby="docs-tab-xlsx">
               <div class="xlsx-toolbar">
                 <div class="jql-chip"><strong>JQL</strong> project = "PROD" AND sprint in openSprints() ORDER BY priority DESC</div>
-                <span class="xlsx-export-pill">↓ Download .xlsx · 48 issues</span>
+                <span class="xlsx-export-pill" data-i18n="preview.xlsxBtn">↓ Download .xlsx · 48 issues</span>
               </div>
               <div class="xlsx-table-scroll">
                 <table class="xlsx-table">
                   <thead>
                     <tr>
-                      <th>Key</th>
-                      <th>Summary</th>
-                      <th>Status</th>
-                      <th>Assignee</th>
-                      <th style="text-align:right">Time Spent</th>
-                      <th style="text-align:right">Story Pts</th>
+                      <th data-i18n="preview.colKey">Key</th>
+                      <th data-i18n="preview.colSummary">Summary</th>
+                      <th data-i18n="preview.colStatus">Status</th>
+                      <th data-i18n="preview.colAssignee">Assignee</th>
+                      <th style="text-align:right" data-i18n="preview.colTime">Time Spent</th>
+                      <th style="text-align:right" data-i18n="preview.colPts">Story Pts</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
                       <td class="col-key">PROD-142</td>
-                      <td>OAuth 2.0 SSO callback hardening &amp; audit logs</td>
-                      <td><span class="st-badge st-done">Done</span></td>
+                      <td data-i18n="preview.row1Summary">OAuth 2.0 SSO callback hardening &amp; audit logs</td>
+                      <td><span class="st-badge st-done" data-i18n="preview.stDone">Done</span></td>
                       <td>M. Weber</td>
                       <td class="col-num">6.50 h</td>
                       <td class="col-num">5</td>
                     </tr>
                     <tr>
                       <td class="col-key">PROD-148</td>
-                      <td>Quarterly revenue export templates (DE / EN)</td>
-                      <td><span class="st-badge st-progress">In Progress</span></td>
+                      <td data-i18n="preview.row2Summary">Quarterly revenue export templates (DE / EN)</td>
+                      <td><span class="st-badge st-progress" data-i18n="preview.stProgress">In Progress</span></td>
                       <td>L. Schneider</td>
                       <td class="col-num">11.00 h</td>
                       <td class="col-num">8</td>
                     </tr>
                     <tr>
                       <td class="col-key">PROD-151</td>
-                      <td>Branded PDF executive header &amp; A3 auto-layout</td>
-                      <td><span class="st-badge st-review">In Review</span></td>
+                      <td data-i18n="preview.row3Summary">Branded PDF executive header &amp; A3 auto-layout</td>
+                      <td><span class="st-badge st-review" data-i18n="preview.stReview">In Review</span></td>
                       <td>K. Hoffmann</td>
                       <td class="col-num">4.25 h</td>
                       <td class="col-num">3</td>
                     </tr>
                     <tr>
                       <td class="col-key">PROD-156</td>
-                      <td>Multi-project JQL pagination for 1,000+ issues</td>
-                      <td><span class="st-badge st-done">Done</span></td>
+                      <td data-i18n="preview.row4Summary">Multi-project JQL pagination for 1,000+ issues</td>
+                      <td><span class="st-badge st-done" data-i18n="preview.stDone">Done</span></td>
                       <td>S. Braun</td>
                       <td class="col-num">8.00 h</td>
                       <td class="col-num">5</td>
@@ -160,11 +168,11 @@
               </div>
               <div class="xlsx-footer">
                 <div class="sheet-tabs" aria-label="Workbook sheets">
-                  <span class="sheet-tab is-current">Issues</span>
-                  <span class="sheet-tab">Worklogs</span>
-                  <span class="sheet-tab">Summary</span>
+                  <span class="sheet-tab is-current" data-i18n="preview.sheetIssues">Issues</span>
+                  <span class="sheet-tab" data-i18n="preview.sheetWorklogs">Worklogs</span>
+                  <span class="sheet-tab" data-i18n="preview.sheetSummary">Summary</span>
                 </div>
-                <span class="formula-pill">SUM(E2:E5) = <strong>29.75 h</strong> · Real numeric cells · A4 print-ready</span>
+                <span class="formula-pill" data-i18n-html="preview.formula">SUM(E2:E5) = <strong>29.75 h</strong> · Real numeric cells · A4 print-ready</span>
               </div>
             </div>
 
@@ -175,24 +183,24 @@
                   <div class="pdf-brand-left">
                     <div class="pdf-logo-box">AC</div>
                     <div>
-                      <div class="pdf-title-main">Q4 Sprint 24 — Executive Issue Report</div>
-                      <div class="pdf-title-sub">ACME Systems GmbH · Custom brand colour &amp; PNG/JPEG logo</div>
+                      <div class="pdf-title-main" data-i18n="preview.pdfTitle">Q4 Sprint 24 — Executive Issue Report</div>
+                      <div class="pdf-title-sub" data-i18n="preview.pdfSub">ACME Systems GmbH · Custom brand colour &amp; PNG/JPEG logo</div>
                     </div>
                   </div>
-                  <div class="pdf-date">Dec 22, 2026 · A4 Landscape</div>
+                  <div class="pdf-date" data-i18n="preview.pdfDate">Dec 22, 2026 · A4 Landscape</div>
                 </div>
                 <div class="pdf-content">
                   <div class="pdf-kpi-grid">
                     <div class="pdf-kpi">
-                      <div class="pdf-kpi-label">Total Issues</div>
+                      <div class="pdf-kpi-label" data-i18n="preview.pdfKpi1">Total Issues</div>
                       <div class="pdf-kpi-val">48</div>
                     </div>
                     <div class="pdf-kpi">
-                      <div class="pdf-kpi-label">Logged Hours</div>
+                      <div class="pdf-kpi-label" data-i18n="preview.pdfKpi2">Logged Hours</div>
                       <div class="pdf-kpi-val">142.5 h</div>
                     </div>
                     <div class="pdf-kpi">
-                      <div class="pdf-kpi-label">Completed</div>
+                      <div class="pdf-kpi-label" data-i18n="preview.pdfKpi3">Completed</div>
                       <div class="pdf-kpi-val">87.5%</div>
                     </div>
                   </div>
@@ -200,32 +208,32 @@
                     <table class="pdf-mini-table">
                       <thead>
                         <tr>
-                          <th>Key</th>
-                          <th>Issue Summary</th>
-                          <th>Status</th>
-                          <th>Owner</th>
-                          <th style="text-align:right">Logged</th>
+                          <th data-i18n="preview.colKey">Key</th>
+                          <th data-i18n="preview.colSummary">Summary</th>
+                          <th data-i18n="preview.colStatus">Status</th>
+                          <th data-i18n="preview.pdfColOwner">Owner</th>
+                          <th style="text-align:right" data-i18n="preview.pdfColLogged">Logged</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
                           <td><strong>PROD-142</strong></td>
-                          <td>OAuth 2.0 SSO callback hardening &amp; audit logs</td>
-                          <td>Done</td>
+                          <td data-i18n="preview.row1Summary">OAuth 2.0 SSO callback hardening &amp; audit logs</td>
+                          <td data-i18n="preview.stDone">Done</td>
                           <td>M. Weber</td>
                           <td style="text-align:right">6.5 h</td>
                         </tr>
                         <tr>
                           <td><strong>PROD-148</strong></td>
-                          <td>Quarterly revenue export templates (DE / EN)</td>
-                          <td>In Progress</td>
+                          <td data-i18n="preview.row2Summary">Quarterly revenue export templates (DE / EN)</td>
+                          <td data-i18n="preview.stProgress">In Progress</td>
                           <td>L. Schneider</td>
                           <td style="text-align:right">11.0 h</td>
                         </tr>
                         <tr>
                           <td><strong>PROD-151</strong></td>
-                          <td>Branded PDF executive header &amp; A3 auto-layout</td>
-                          <td>In Review</td>
+                          <td data-i18n="preview.row3Summary">Branded PDF executive header &amp; A3 auto-layout</td>
+                          <td data-i18n="preview.stReview">In Review</td>
                           <td>K. Hoffmann</td>
                           <td style="text-align:right">4.25 h</td>
                         </tr>
@@ -234,8 +242,8 @@
                   </div>
                 </div>
                 <div class="pdf-footer-strip">
-                  <span>ACME Systems GmbH · Generated locally in browser</span>
-                  <span>Page 1 of 4</span>
+                  <span data-i18n="preview.pdfFooterLeft">ACME Systems GmbH · Generated locally in browser</span>
+                  <span data-i18n="preview.pdfFooterRight">Page 1 of 4</span>
                 </div>
               </div>
             </div>
@@ -243,49 +251,49 @@
             <!-- Panel 3: Client Timesheet (.docx) -->
             <div class="preview-panel" id="docs-panel-docx" role="tabpanel" aria-labelledby="docs-tab-docx">
               <div class="ts-controls">
-                <span class="ts-chip">Client: <strong>Muster GmbH</strong></span>
-                <span class="ts-chip">Rate: <strong>€120 / h</strong></span>
-                <span class="ts-chip">Language: <strong>DE / EN</strong></span>
-                <span class="ts-chip">Period: <strong>Dec 1–22, 2026</strong></span>
+                <span class="ts-chip" data-i18n-html="preview.tsClient">Client: <strong>Muster GmbH</strong></span>
+                <span class="ts-chip" data-i18n-html="preview.tsRate">Rate: <strong>€120 / h</strong></span>
+                <span class="ts-chip" data-i18n-html="preview.tsLang">Language: <strong>DE / EN</strong></span>
+                <span class="ts-chip" data-i18n-html="preview.tsPeriod">Period: <strong>Dec 1–22, 2026</strong></span>
               </div>
               <div class="ts-doc">
                 <div class="ts-doc-head">
                   <div>
-                    <div class="ts-doc-title">Timesheet — Muster GmbH (Editable .docx / .pdf)</div>
-                    <div class="ts-doc-sub">Totals by person &amp; issue · Ready for client sign-off</div>
+                    <div class="ts-doc-title" data-i18n="preview.tsDocTitle">Timesheet — Muster GmbH (Editable .docx / .pdf)</div>
+                    <div class="ts-doc-sub" data-i18n="preview.tsDocSub">Totals by person &amp; issue · Ready for client sign-off</div>
                   </div>
-                  <span class="xlsx-export-pill">↓ Download .docx</span>
+                  <span class="xlsx-export-pill" data-i18n="preview.tsBtn">↓ Download .docx</span>
                 </div>
                 <div class="xlsx-table-scroll" style="border:0;border-radius:0">
                   <table class="xlsx-table" style="min-width:520px">
                     <thead>
                       <tr>
-                        <th>Issue</th>
-                        <th>Contributor</th>
-                        <th>Worklog Note</th>
-                        <th style="text-align:right">Hours</th>
-                        <th style="text-align:right">Amount</th>
+                        <th data-i18n="preview.tsColIssue">Issue</th>
+                        <th data-i18n="preview.tsColPerson">Contributor</th>
+                        <th data-i18n="preview.tsColNote">Worklog Note</th>
+                        <th style="text-align:right" data-i18n="preview.tsColHours">Hours</th>
+                        <th style="text-align:right" data-i18n="preview.tsColAmount">Amount</th>
                       </tr>
                     </thead>
                     <tbody>
                       <tr>
                         <td class="col-key">PROD-142</td>
                         <td>M. Weber</td>
-                        <td>SSO callback security review &amp; deployment</td>
+                        <td data-i18n="preview.tsNote1">SSO callback security review &amp; deployment</td>
                         <td class="col-num">6.50 h</td>
                         <td class="col-num">€780.00</td>
                       </tr>
                       <tr>
                         <td class="col-key">PROD-148</td>
                         <td>L. Schneider</td>
-                        <td>Excel &amp; PDF template engine implementation</td>
+                        <td data-i18n="preview.tsNote2">Excel &amp; PDF template engine implementation</td>
                         <td class="col-num">11.00 h</td>
                         <td class="col-num">€1,320.00</td>
                       </tr>
                       <tr>
                         <td class="col-key">PROD-151</td>
                         <td>K. Hoffmann</td>
-                        <td>PDF branding header &amp; QA verification</td>
+                        <td data-i18n="preview.tsNote3">PDF branding header &amp; QA verification</td>
                         <td class="col-num">4.25 h</td>
                         <td class="col-num">€510.00</td>
                       </tr>
@@ -293,12 +301,12 @@
                   </table>
                 </div>
                 <div class="ts-summary-bar">
-                  <span class="ts-total-label">Total billable worklogs (3 entries · Title stays “Timesheet”, never an invoice)</span>
-                  <span class="ts-total-amount">21.75 h · €2,610.00</span>
+                  <span class="ts-total-label" data-i18n="preview.tsTotalLabel">Total billable worklogs (3 entries · Title stays “Timesheet”, never an invoice)</span>
+                  <span class="ts-total-amount" data-i18n="preview.tsTotalAmount">21.75 h · €2,610.00</span>
                 </div>
                 <div class="ts-sign-row">
-                  <div class="ts-sign-line">Client Approval / Signature</div>
-                  <div class="ts-sign-line">Date &amp; Place</div>
+                  <div class="ts-sign-line" data-i18n="preview.tsSignLeft">Client Approval / Signature</div>
+                  <div class="ts-sign-line" data-i18n="preview.tsSignRight">Date &amp; Place</div>
                 </div>
               </div>
             </div>
@@ -309,139 +317,139 @@
 
       <div class="wrap doc-shell">
         <aside class="doc-sidebar" aria-label="Documentation contents">
-          <p class="doc-sidebar-title">On this page</p>
+          <p class="doc-sidebar-title" data-i18n="jira.tocTitle">On this page</p>
           <ol class="doc-toc">
-            <li><a href="#quickstart">Quick start</a></li>
-            <li><a href="#start">1. Where to find the app</a></li>
-            <li><a href="#issues">2. Choose issues</a></li>
-            <li><a href="#columns">3. Columns &amp; custom fields</a></li>
-            <li><a href="#formats">4. File formats</a></li>
-            <li><a href="#single">5. Export a single issue</a></li>
-            <li><a href="#timesheet">6. Client timesheets</a></li>
-            <li><a href="#templates">7. Templates</a></li>
-            <li><a href="#language">8. Language</a></li>
-            <li><a href="#data">9. Data, privacy &amp; permissions</a></li>
-            <li><a href="#limits">10. Known limits</a></li>
-            <li><a href="#help">11. Troubleshooting &amp; FAQ</a></li>
+            <li><a href="#quickstart" data-i18n="jira.tocQuick">Quick start</a></li>
+            <li><a href="#start" data-i18n="jira.toc1">1. Where to find the app</a></li>
+            <li><a href="#issues" data-i18n="jira.toc2">2. Choose issues</a></li>
+            <li><a href="#columns" data-i18n="jira.toc3">3. Columns &amp; custom fields</a></li>
+            <li><a href="#formats" data-i18n="jira.toc4">4. File formats</a></li>
+            <li><a href="#single" data-i18n="jira.toc5">5. Export a single issue</a></li>
+            <li><a href="#timesheet" data-i18n="jira.toc6">6. Client timesheets</a></li>
+            <li><a href="#templates" data-i18n="jira.toc7">7. Templates</a></li>
+            <li><a href="#language" data-i18n="jira.toc8">8. Language</a></li>
+            <li><a href="#data" data-i18n="jira.toc9">9. Data, privacy &amp; permissions</a></li>
+            <li><a href="#limits" data-i18n="jira.toc10">10. Known limits</a></li>
+            <li><a href="#help" data-i18n="jira.toc11">11. Troubleshooting &amp; FAQ</a></li>
           </ol>
         </aside>
 
         <article class="prose">
-          <div class="callout callout-emerald" id="quickstart">
+          <div class="callout callout-emerald" id="quickstart" data-i18n-html="jira.quickStart">
             <strong>Quick start:</strong> Open <strong>Apps → Clean Excel + PDF Exporter</strong>
             (or the Project sidebar), choose a Project, Sprint, Saved filter, or JQL query,
             click <strong>Load preview</strong>, pick your columns and format (Excel, PDF, Word,
             or Timesheet), and download immediately in your browser.
           </div>
 
-          <h2 id="start">1. Where to find the app</h2>
+          <h2 id="start" data-i18n="jira.s1h">1. Where to find the app</h2>
           <div class="table-wrap">
             <table>
               <thead>
-                <tr><th>Place in Jira</th><th>What it does</th></tr>
+                <tr><th data-i18n="jira.s1th1">Place in Jira</th><th data-i18n="jira.s1th2">What it does</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong>Apps</strong> menu → <em>Clean Excel + PDF Exporter</em></td><td>Export from any project, sprint, saved filter, or JQL query.</td></tr>
-                <tr><td>Project sidebar → <em>Excel + PDF Exporter</em></td><td>Same page, already limited to the current project.</td></tr>
-                <tr><td>Issue view → <strong>•••</strong> → <em>Export PDF / Excel</em></td><td>One-click export of the open issue.</td></tr>
+                <tr><td data-i18n-html="jira.s1r1c1"><strong>Apps</strong> menu → <em>Clean Excel + PDF Exporter</em></td><td data-i18n="jira.s1r1c2">Export from any project, sprint, saved filter, or JQL query.</td></tr>
+                <tr><td data-i18n-html="jira.s1r2c1">Project sidebar → <em>Excel + PDF Exporter</em></td><td data-i18n="jira.s1r2c2">Same page, already limited to the current project.</td></tr>
+                <tr><td data-i18n-html="jira.s1r3c1">Issue view → <strong>•••</strong> → <em>Export PDF / Excel</em></td><td data-i18n="jira.s1r3c2">One-click export of the open issue.</td></tr>
               </tbody>
             </table>
           </div>
 
-          <h2 id="issues">2. Choose issues</h2>
-          <p>Under <strong>Which issues?</strong> pick a <strong>Project</strong>, a <strong>Sprint</strong>, or a <strong>Saved filter</strong>, or type a <strong>JQL query</strong>, for example:</p>
+          <h2 id="issues" data-i18n="jira.s2h">2. Choose issues</h2>
+          <p data-i18n-html="jira.s2p1">Under <strong>Which issues?</strong> pick a <strong>Project</strong>, a <strong>Sprint</strong>, or a <strong>Saved filter</strong>, or type a <strong>JQL query</strong>, for example:</p>
           <p><code>project = "PROJ" AND status != Done ORDER BY priority DESC</code></p>
-          <p>Click <strong>Load preview</strong>. The preview shows the first matching issues and about how many there are in total. Large exports with more than 1,000 issues are loaded page by page with a progress bar, and you can cancel at any time.</p>
+          <p data-i18n-html="jira.s2p2">Click <strong>Load preview</strong>. The preview shows the first matching issues and about how many there are in total. Large exports with more than 1,000 issues are loaded page by page with a progress bar, and you can cancel at any time.</p>
 
-          <h2 id="columns">3. Columns and custom fields</h2>
-          <p>Under <strong>Columns</strong> choose what goes into the file: key, type, summary, status, priority, assignee, reporter, project, sprint, story points, time spent, estimate, created, updated, due date, resolution, labels, components, fix versions, parent, and description.</p>
-          <p>Your own Jira fields are listed under <strong>Custom fields from your Jira</strong>. Use <strong>Find a field</strong> to search by name.</p>
+          <h2 id="columns" data-i18n="jira.s3h">3. Columns and custom fields</h2>
+          <p data-i18n-html="jira.s3p1">Under <strong>Columns</strong> choose what goes into the file: key, type, summary, status, priority, assignee, reporter, project, sprint, story points, time spent, estimate, created, updated, due date, resolution, labels, components, fix versions, parent, and description.</p>
+          <p data-i18n-html="jira.s3p2">Your own Jira fields are listed under <strong>Custom fields from your Jira</strong>. Use <strong>Find a field</strong> to search by name.</p>
 
-          <h2 id="formats">4. File formats</h2>
+          <h2 id="formats" data-i18n="jira.s4h">4. File formats</h2>
           <div class="table-wrap">
             <table>
               <thead>
-                <tr><th>Format</th><th>Best for</th><th>Options</th></tr>
+                <tr><th data-i18n="jira.s4th1">Format</th><th data-i18n="jira.s4th2">Best for</th><th data-i18n="jira.s4th3">Options</th></tr>
               </thead>
               <tbody>
-                <tr><td><strong>Excel</strong> (.xlsx)</td><td>Filtering and calculating</td><td>Overview sheet with key figures, comments sheet, work log sheet. Print-ready on A4 landscape; dates and numbers are real Excel values.</td></tr>
-                <tr><td><strong>PDF report</strong></td><td>Sharing a list of issues</td><td>Title, company name in the footer, your logo, and a brand colour. Reports with 13 or more columns automatically switch to A3 landscape.</td></tr>
-                <tr><td><strong>PDF issue report</strong></td><td>Sign-off and audit of one issue</td><td>Details, description, comments, and work logs of one issue.</td></tr>
-                <tr><td><strong>Word</strong> (.docx)</td><td>Editing before sending</td><td>Issue report and timesheet as Word files.</td></tr>
+                <tr><td data-i18n-html="jira.s4r1c1"><strong>Excel</strong> (.xlsx)</td><td data-i18n="jira.s4r1c2">Filtering and calculating</td><td data-i18n="jira.s4r1c3">Overview sheet with key figures, comments sheet, work log sheet. Print-ready on A4 landscape; dates and numbers are real Excel values.</td></tr>
+                <tr><td data-i18n-html="jira.s4r2c1"><strong>PDF report</strong></td><td data-i18n="jira.s4r2c2">Sharing a list of issues</td><td data-i18n="jira.s4r2c3">Title, company name in the footer, your logo, and a brand colour. Reports with 13 or more columns automatically switch to A3 landscape.</td></tr>
+                <tr><td data-i18n-html="jira.s4r3c1"><strong>PDF issue report</strong></td><td data-i18n="jira.s4r3c2">Sign-off and audit of one issue</td><td data-i18n="jira.s4r3c3">Details, description, comments, and work logs of one issue.</td></tr>
+                <tr><td data-i18n-html="jira.s4r4c1"><strong>Word</strong> (.docx)</td><td data-i18n="jira.s4r4c2">Editing before sending</td><td data-i18n="jira.s4r4c3">Issue report and timesheet as Word files.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Choose the format under <strong>Which format?</strong> and click the download button, e.g. <strong>Download Excel file</strong>.</p>
+          <p data-i18n-html="jira.s4p1">Choose the format under <strong>Which format?</strong> and click the download button, e.g. <strong>Download Excel file</strong>.</p>
 
-          <h2 id="single">5. Export a single issue</h2>
-          <p>Open an issue, click <strong>•••</strong> and choose <strong>Export PDF / Excel</strong>. Pick <strong>PDF issue report</strong>, Excel, or Word and download the file.</p>
+          <h2 id="single" data-i18n="jira.s5h">5. Export a single issue</h2>
+          <p data-i18n-html="jira.s5p1">Open an issue, click <strong>•••</strong> and choose <strong>Export PDF / Excel</strong>. Pick <strong>PDF issue report</strong>, Excel, or Word and download the file.</p>
 
-          <h2 id="timesheet">6. Client timesheets</h2>
-          <p>Open <strong>Timesheet</strong> to turn Jira work logs into a timesheet for your clients:</p>
+          <h2 id="timesheet" data-i18n="jira.s6h">6. Client timesheets</h2>
+          <p data-i18n-html="jira.s6p1">Open <strong>Timesheet</strong> to turn Jira work logs into a timesheet for your clients:</p>
           <ol>
-            <li>Choose the <strong>Period</strong>: this week, last week, this month, last month, everything, or a custom period.</li>
-            <li>Click <strong>Show hours</strong>. Project, sprint, and filter from the left side apply here too.</li>
-            <li>Enter the <strong>Client</strong>, an hourly rate, and an optional note. Earlier clients can be picked from the list and bring their rate with them.</li>
-            <li>Click <strong>Download timesheet</strong> for a PDF or Word file with totals by person and by issue, the details, and signature fields.</li>
+            <li data-i18n-html="jira.s6li1">Choose the <strong>Period</strong>: this week, last week, this month, last month, everything, or a custom period.</li>
+            <li data-i18n-html="jira.s6li2">Click <strong>Show hours</strong>. Project, sprint, and filter from the left side apply here too.</li>
+            <li data-i18n-html="jira.s6li3">Enter the <strong>Client</strong>, an hourly rate, and an optional note. Earlier clients can be picked from the list and bring their rate with them.</li>
+            <li data-i18n-html="jira.s6li4">Click <strong>Download timesheet</strong> for a PDF or Word file with totals by person and by issue, the details, and signature fields.</li>
           </ol>
-          <div class="callout">
+          <div class="callout" data-i18n-html="jira.s6note">
             <strong>Safety note:</strong> Client, rate, and note are empty every time you open the timesheet, so nothing goes to the wrong client by accident. A timesheet is not an invoice — its title always stays “Timesheet”.
           </div>
-          <p>Work logs count by their start time in the chosen time zone. Only work logs you are allowed to see in Jira are included. Hours of people without an hourly rate are shown but not added to the amount.</p>
+          <p data-i18n="jira.s6p2">Work logs count by their start time in the chosen time zone. Only work logs you are allowed to see in Jira are included. Hours of people without an hourly rate are shown but not added to the amount.</p>
 
-          <h2 id="templates">7. Templates</h2>
-          <p>Under <strong>Templates</strong>, give your current selection a name, e.g. “Sprint review”, and click <strong>Save selection as template</strong>. A template remembers the query, columns, and format. Templates are stored in your Jira site's native app storage (Atlassian Forge storage).</p>
+          <h2 id="templates" data-i18n="jira.s7h">7. Templates</h2>
+          <p data-i18n-html="jira.s7p1">Under <strong>Templates</strong>, give your current selection a name, e.g. “Sprint review”, and click <strong>Save selection as template</strong>. A template remembers the query, columns, and format. Templates are stored in your Jira site's native app storage (Atlassian Forge storage).</p>
 
-          <h2 id="language">8. Language</h2>
-          <p>The app opens in your Jira language: German for German, English for every other language. Switch it at the top right under <strong>Language</strong>. Your choice also applies to the PDF, Excel, and Word files and their file names. Field values such as status names come unchanged from Jira.</p>
+          <h2 id="language" data-i18n="jira.s8h">8. Language</h2>
+          <p data-i18n-html="jira.s8p1">The app opens in your Jira language: German for German, English for every other language. Switch it at the top right under <strong>Language</strong>. Your choice also applies to the PDF, Excel, and Word files and their file names. Field values such as status names come unchanged from Jira.</p>
 
-          <h2 id="data">9. Data, privacy and permissions</h2>
-          <div class="callout callout-emerald">
+          <h2 id="data" data-i18n="jira.s9h">9. Data, privacy and permissions</h2>
+          <div class="callout callout-emerald" data-i18n-html="jira.s9callout">
             <strong>Runs on Atlassian · Data Residency:</strong> This app runs 100% on Atlassian Forge. Minderline Software operates no external backend servers for this app and receives zero Jira data.
           </div>
           <ul>
-            <li><strong>Runs on Atlassian:</strong> the app runs completely on Atlassian Forge. It has no external servers and sends no data outside Atlassian.</li>
-            <li><strong>Files are created in your browser:</strong> exported files are never uploaded anywhere.</li>
-            <li><strong>Read-only:</strong> the app cannot change, create, or delete issues.</li>
-            <li><strong>Stored on your site:</strong> only your templates, in Forge app storage.</li>
-            <li><strong>Stored only in your browser:</strong> client list, hourly rates, company name, logo, and colour (browser local storage). Clearing your browser data removes them.</li>
+            <li data-i18n-html="jira.s9li1"><strong>Runs on Atlassian:</strong> the app runs completely on Atlassian Forge. It has no external servers and sends no data outside Atlassian.</li>
+            <li data-i18n-html="jira.s9li2"><strong>Files are created in your browser:</strong> exported files are never uploaded anywhere.</li>
+            <li data-i18n-html="jira.s9li3"><strong>Read-only:</strong> the app cannot change, create, or delete issues.</li>
+            <li data-i18n-html="jira.s9li4"><strong>Stored on your site:</strong> only your templates, in Forge app storage.</li>
+            <li data-i18n-html="jira.s9li5"><strong>Stored only in your browser:</strong> client list, hourly rates, company name, logo, and colour (browser local storage). Clearing your browser data removes them.</li>
           </ul>
           <div class="table-wrap">
             <table>
               <thead>
-                <tr><th>Permission (scope)</th><th>Why the app needs it</th></tr>
+                <tr><th data-i18n="jira.s9th1">Permission (scope)</th><th data-i18n="jira.s9th2">Why the app needs it</th></tr>
               </thead>
               <tbody>
-                <tr><td><code>read:jira-work</code></td><td>Read issues, fields, comments, work logs, projects, sprints, and saved filters for the export.</td></tr>
-                <tr><td><code>read:jira-user</code></td><td>Show names of assignees, reporters, and authors of comments and work logs.</td></tr>
-                <tr><td><code>storage:app</code></td><td>Save your export templates on your Jira site.</td></tr>
+                <tr><td><code>read:jira-work</code></td><td data-i18n="jira.s9r1c2">Read issues, fields, comments, work logs, projects, sprints, and saved filters for the export.</td></tr>
+                <tr><td><code>read:jira-user</code></td><td data-i18n="jira.s9r2c2">Show names of assignees, reporters, and authors of comments and work logs.</td></tr>
+                <tr><td><code>storage:app</code></td><td data-i18n="jira.s9r3c2">Save your export templates on your Jira site.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Full privacy policy: <a href="https://minderline.com/privacy/">minderline.com/privacy</a></p>
+          <p data-i18n-html="jira.s9p1">Full privacy policy: <a href="https://minderline.com/privacy/">minderline.com/privacy</a></p>
 
-          <h2 id="limits">10. Known limits</h2>
+          <h2 id="limits" data-i18n="jira.s10h">10. Known limits</h2>
           <ul>
-            <li>PDF files cannot show Japanese, Chinese, or Korean characters yet. Excel and Word can.</li>
-            <li>The app only sees issues and work logs that your Jira account is allowed to see.</li>
-            <li>Logos must be PNG or JPEG images.</li>
+            <li data-i18n="jira.s10li1">PDF files cannot show Japanese, Chinese, or Korean characters yet. Excel and Word can.</li>
+            <li data-i18n="jira.s10li2">The app only sees issues and work logs that your Jira account is allowed to see.</li>
+            <li data-i18n="jira.s10li3">Logos must be PNG or JPEG images.</li>
           </ul>
 
-          <h2 id="help">11. Troubleshooting, FAQ &amp; support</h2>
+          <h2 id="help" data-i18n="jira.s11h">11. Troubleshooting, FAQ &amp; support</h2>
           <div class="table-wrap">
             <table>
               <thead>
-                <tr><th>Message / Situation</th><th>What to do</th></tr>
+                <tr><th data-i18n="jira.s11th1">Message / Situation</th><th data-i18n="jira.s11th2">What to do</th></tr>
               </thead>
               <tbody>
-                <tr><td>“Jira does not understand this query”</td><td>Check spelling, field names, and quotation marks in your JQL.</td></tr>
-                <tr><td>“You do not have the Jira permission …”</td><td>Ask your Jira admin for access to the project or filter.</td></tr>
-                <tr><td>“Jira is limiting requests right now”</td><td>Wait a moment and try again. Very large exports may need a second try.</td></tr>
-                <tr><td>No issues in the preview</td><td>Change the project, sprint, or JQL query.</td></tr>
+                <tr><td data-i18n="jira.s11r1c1">“Jira does not understand this query”</td><td data-i18n="jira.s11r1c2">Check spelling, field names, and quotation marks in your JQL.</td></tr>
+                <tr><td data-i18n="jira.s11r2c1">“You do not have the Jira permission …”</td><td data-i18n="jira.s11r2c2">Ask your Jira admin for access to the project or filter.</td></tr>
+                <tr><td data-i18n="jira.s11r3c1">“Jira is limiting requests right now”</td><td data-i18n="jira.s11r3c2">Wait a moment and try again. Very large exports may need a second try.</td></tr>
+                <tr><td data-i18n="jira.s11r4c1">No issues in the preview</td><td data-i18n="jira.s11r4c2">Change the project, sprint, or JQL query.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>
+          <p data-i18n-html="jira.s11p1">
             Still stuck or need help with an enterprise security review? Contact us via our
             <a href="https://minderline.com/support/">support page</a> or email
             <a href="mailto:support@minderline.com">support@minderline.com</a>. Please include
@@ -463,35 +471,36 @@
             </svg>
               <span>Minderline Software</span>
             </p>
-            <p class="footer-desc">
+            <p class="footer-desc" data-i18n="footer.desc">
               Focused Atlassian Forge apps and local-first B2B tools built in Germany.
               Zero external servers, zero trackers, zero cookies.
             </p>
           </div>
           <div class="footer-col">
-            <h4>Products</h4>
+            <h4 data-i18n="footer.colProducts">Products</h4>
             <ul>
-              <li><a href="/jira-exporter/">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
-              <li><a href="/#deckpress">DeckPress for Figma</a></li>
-              <li><a href="/support/">Support Portal</a></li>
+              <li><a href="/jira-exporter/" data-i18n="footer.jiraProduct">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
+              <li><a href="/#deckpress" data-i18n="footer.deckpress">DeckPress for Figma</a></li>
+              <li><a href="/support/" data-i18n="footer.supportPortal">Support Portal</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Legal &amp; Contact</h4>
+            <h4 data-i18n="footer.colLegal">Legal &amp; Contact</h4>
             <ul>
-              <li><a href="/privacy/">Privacy Policy</a></li>
-              <li><a href="/terms/">Terms &amp; EULA</a></li>
-              <li><a href="/impressum/">Impressum</a></li>
+              <li><a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a></li>
+              <li><a href="/terms/" data-i18n="footer.terms">Terms &amp; EULA</a></li>
+              <li><a href="/impressum/" data-i18n="footer.impressum">Impressum</a></li>
               <li><a href="mailto:support@minderline.com">support@minderline.com</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
           <span>© 2026 Minderline Software — Denis Minderlein</span>
-          <span>Made in Germany · Zero cookies &amp; zero trackers</span>
+          <span data-i18n="footer.madeIn">Made in Germany · Zero cookies &amp; zero trackers</span>
         </div>
       </div>
     </footer>
+    <script src="/i18n.js"></script>
     <script src="/site.js"></script>
   </body>
 </html>

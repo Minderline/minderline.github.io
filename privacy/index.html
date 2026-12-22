@@ -24,16 +24,24 @@
           <span>Minderline Software</span>
         </a>
         <nav class="nav" aria-label="Primary">
-          <a href="/#products">Products</a>
-          <a href="/jira-exporter/">Jira Exporter Docs</a>
-          <a href="/support/">Support</a>
-          <a href="/privacy/" aria-current="page">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="/impressum/">Impressum</a>
-          <a class="nav-cta" href="/support/#kontaktformular">Contact</a>
+          <a href="/#products" data-i18n="nav.products">Products</a>
+          <a href="/jira-exporter/" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+          <a href="/support/" data-i18n="nav.support">Support</a>
+          <a href="/privacy/" aria-current="page" data-i18n="nav.privacy">Privacy</a>
+          <a href="/terms/" data-i18n="nav.terms">Terms</a>
+          <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="nav-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
         </nav>
         <div class="header-mobile-actions">
-          <a class="mobile-cta" href="/support/#kontaktformular">Contact</a>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="mobile-cta" href="/support/#kontaktformular" data-i18n="nav.contact">Contact</a>
           <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Toggle navigation menu">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
           </button>
@@ -42,21 +50,21 @@
     </header>
     <div class="mobile-drawer" data-mobile-drawer>
       <nav aria-label="Mobile navigation">
-        <a href="/#products">Products</a>
-        <a href="/jira-exporter/">Jira Exporter Docs</a>
-        <a href="/support/">Support &amp; Contact</a>
-        <a href="/privacy/" aria-current="page">Privacy Policy</a>
-        <a href="/terms/">Terms &amp; EULA</a>
-        <a href="/impressum/">Impressum</a>
+        <a href="/#products" data-i18n="nav.products">Products</a>
+        <a href="/jira-exporter/" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+        <a href="/support/" data-i18n="nav.supportContact">Support &amp; Contact</a>
+        <a href="/privacy/" aria-current="page" data-i18n="nav.privacyFull">Privacy Policy</a>
+        <a href="/terms/" data-i18n="nav.termsFull">Terms &amp; EULA</a>
+        <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
       </nav>
     </div>
 
     <main id="content">
       <section class="page-hero">
         <div class="wrap">
-          <p class="eyebrow">Legal · GDPR / DSGVO</p>
-          <h1>Privacy Policy</h1>
-          <p class="lede">
+          <p class="eyebrow" data-i18n="priv.eyebrow">Legal · GDPR / DSGVO</p>
+          <h1 data-i18n="priv.h1">Privacy Policy</h1>
+          <p class="lede" data-i18n="priv.lede">
             Local-first software, native Atlassian Forge apps, zero trackers, and zero cookies.
           </p>
         </div>
@@ -64,61 +72,61 @@
 
       <div class="wrap doc-shell">
         <aside class="doc-sidebar" aria-label="Privacy Policy sections">
-          <p class="doc-sidebar-title">Sections</p>
+          <p class="doc-sidebar-title" data-i18n="priv.tocTitle">Sections</p>
           <ol class="doc-toc">
-            <li><a href="#core">1. Zero Data Collection</a></li>
-            <li><a href="#permissions">2. Permissions &amp; Storage</a></li>
-            <li><a href="#jira-app">2a. Jira Exporter App</a></li>
-            <li><a href="#payments">3. Payments &amp; Licensing</a></li>
-            <li><a href="#emails">4. Support Emails</a></li>
-            <li><a href="#contact-form-privacy">4a. Contact Form</a></li>
-            <li><a href="#rights">5. Your GDPR Rights</a></li>
-            <li><a href="#website">6. This Website</a></li>
+            <li><a href="#core" data-i18n="priv.toc1">1. Zero Data Collection</a></li>
+            <li><a href="#permissions" data-i18n="priv.toc2">2. Permissions &amp; Storage</a></li>
+            <li><a href="#jira-app" data-i18n="priv.toc2a">2a. Jira Exporter App</a></li>
+            <li><a href="#payments" data-i18n="priv.toc3">3. Payments &amp; Licensing</a></li>
+            <li><a href="#emails" data-i18n="priv.toc4">4. Support Emails</a></li>
+            <li><a href="#contact-form-privacy" data-i18n="priv.toc4a">4a. Contact Form</a></li>
+            <li><a href="#rights" data-i18n="priv.toc5">5. Your GDPR Rights</a></li>
+            <li><a href="#website" data-i18n="priv.toc6">6. This Website</a></li>
           </ol>
         </aside>
 
         <article class="prose">
           <div class="info-box">
-            <p><strong>Last updated:</strong> December 22, 2026</p>
-            <p><strong>Publisher:</strong> Minderline Software (Denis Minderlein, Sole Proprietorship / Einzelunternehmen), Germany</p>
-            <p><strong>Contact / Support:</strong> <a href="mailto:support@minderline.com">support@minderline.com</a></p>
-            <p><strong>Website:</strong> <a href="https://minderline.com/">https://minderline.com</a></p>
+            <p data-i18n-html="priv.metaDate"><strong>Last updated:</strong> December 22, 2026</p>
+            <p data-i18n-html="priv.metaPub"><strong>Publisher:</strong> Minderline Software (Denis Minderlein, Sole Proprietorship / Einzelunternehmen), Germany</p>
+            <p data-i18n-html="priv.metaContact"><strong>Contact / Support:</strong> <a href="mailto:support@minderline.com">support@minderline.com</a></p>
+            <p data-i18n-html="priv.metaWeb"><strong>Website:</strong> <a href="https://minderline.com/">https://minderline.com</a></p>
           </div>
 
-          <h2 id="core">1. Core Principle: Zero Data Collection</h2>
-          <p>
+          <h2 id="core" data-i18n="priv.s1h">1. Core Principle: Zero Data Collection</h2>
+          <p data-i18n-html="priv.s1p">
             Our browser extensions, design plugins, desktop utilities, and marketplace
             add-ons are built to run <strong>100% locally</strong> on your device or
             inside your existing workspace platform.
           </p>
           <ul>
-            <li>
+            <li data-i18n-html="priv.s1li1">
               We do <strong>not</strong> collect, transmit, store, or sell your files,
               documents, page contents, spreadsheets, designs, or personal browsing
               history on external servers.
             </li>
-            <li>
+            <li data-i18n-html="priv.s1li2">
               We do <strong>not</strong> use third-party advertising trackers or
               behavioral analytics inside our tools.
             </li>
           </ul>
 
-          <h2 id="permissions">2. Permissions &amp; Platform Storage</h2>
+          <h2 id="permissions" data-i18n="priv.s2h">2. Permissions &amp; Platform Storage</h2>
           <ul>
-            <li>
+            <li data-i18n="priv.s2li1">
               Any permissions requested by a tool (for example, reading the active tab
               or current spreadsheet) are used strictly on-demand when you trigger a
               feature.
             </li>
-            <li>
+            <li data-i18n="priv.s2li2">
               User settings or preferences are stored locally in your browser/app
               storage (or inside your workspace platform's native storage, such as
               Atlassian Forge Storage).
             </li>
           </ul>
 
-          <h2 id="jira-app">2a. Clean Excel, PDF &amp; Word Exporter for Jira</h2>
-          <p>
+          <h2 id="jira-app" data-i18n="priv.s2ah">2a. Clean Excel, PDF &amp; Word Exporter for Jira</h2>
+          <p data-i18n-html="priv.s2ap">
             The app runs on Atlassian Forge (“Runs on Atlassian”) and sends no data outside
             Atlassian. Exported files are created in your browser and are not uploaded. The app
             stores export templates in Forge app storage on your Jira site. Client names, hourly
@@ -128,8 +136,8 @@
             receives none of this data.
           </p>
 
-          <h2 id="payments">3. Payments &amp; Licensing</h2>
-          <p>
+          <h2 id="payments" data-i18n="priv.s3h">3. Payments &amp; Licensing</h2>
+          <p data-i18n="priv.s3p">
             When you purchase a paid license, payment processing and tax invoicing are
             handled by the marketplace you buy through (Atlassian Marketplace, Chrome
             Web Store, or Figma Community). We receive only the minimal
@@ -137,15 +145,15 @@
             status and order email). We never see or store your credit card details.
           </p>
 
-          <h2 id="emails">4. Support Emails</h2>
-          <p>
+          <h2 id="emails" data-i18n="priv.s4h">4. Support Emails</h2>
+          <p data-i18n="priv.s4p">
             If you contact us by email, we use your message and email address solely
             to answer your request and delete it once no longer needed or required by
             statutory German retention laws.
           </p>
 
-          <h2 id="contact-form-privacy">4a. Contact Form</h2>
-          <p>
+          <h2 id="contact-form-privacy" data-i18n="priv.s4ah">4a. Contact Form</h2>
+          <p data-i18n-html="priv.s4ap">
             For our contact form on <a href="https://minderline.com/support/#kontaktformular">minderline.com/support/#kontaktformular</a>
             we use the service Web3Forms (<a href="https://web3forms.com/" rel="noopener" target="_blank">web3forms.com</a>) as a
             processor. The data you enter (name, email address, and message) is transmitted to
@@ -158,21 +166,21 @@
             necessary connection data (e.g. IP address) when the page is delivered.
           </p>
 
-          <h2 id="rights">5. Your Rights (GDPR / DSGVO)</h2>
-          <p>
+          <h2 id="rights" data-i18n="priv.s5h">5. Your Rights (GDPR / DSGVO)</h2>
+          <p data-i18n-html="priv.s5p">
             Under the EU GDPR, you have the right to access, rectify, or delete
             personal data we hold (such as support emails) and to lodge a complaint
             with a supervisory authority. Contact:
             <a href="mailto:support@minderline.com">support@minderline.com</a>.
           </p>
 
-          <h2 id="website">6. This Website</h2>
-          <p>
+          <h2 id="website" data-i18n="priv.s6h">6. This Website</h2>
+          <p data-i18n-html="priv.s6p">
             The Minderline Software publisher website (<a href="https://minderline.com/">minderline.com</a>)
             uses zero trackers and zero cookies. Pages are served as static documents, with system
             fonts and no third-party analytics or advertising scripts. The only third-party service
             is the optional contact form on the Support page, which uses Web3Forms (see section 4a).
-            If you email us, the support-email rules above apply.
+            Your chosen display language (EN/DE) is stored only in your browser’s local storage.
           </p>
         </article>
       </div>
@@ -190,35 +198,36 @@
             </svg>
               <span>Minderline Software</span>
             </p>
-            <p class="footer-desc">
+            <p class="footer-desc" data-i18n="footer.desc">
               Focused Atlassian Forge apps and local-first B2B tools built in Germany.
               Zero external servers, zero trackers, zero cookies.
             </p>
           </div>
           <div class="footer-col">
-            <h4>Products</h4>
+            <h4 data-i18n="footer.colProducts">Products</h4>
             <ul>
-              <li><a href="/jira-exporter/">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
-              <li><a href="/#deckpress">DeckPress for Figma</a></li>
-              <li><a href="/support/">Support Portal</a></li>
+              <li><a href="/jira-exporter/" data-i18n="footer.jiraProduct">Clean Excel, PDF &amp; Word Exporter for Jira</a></li>
+              <li><a href="/#deckpress" data-i18n="footer.deckpress">DeckPress for Figma</a></li>
+              <li><a href="/support/" data-i18n="footer.supportPortal">Support Portal</a></li>
             </ul>
           </div>
           <div class="footer-col">
-            <h4>Legal &amp; Contact</h4>
+            <h4 data-i18n="footer.colLegal">Legal &amp; Contact</h4>
             <ul>
-              <li><a href="/privacy/">Privacy Policy</a></li>
-              <li><a href="/terms/">Terms &amp; EULA</a></li>
-              <li><a href="/impressum/">Impressum</a></li>
+              <li><a href="/privacy/" data-i18n="footer.privacy">Privacy Policy</a></li>
+              <li><a href="/terms/" data-i18n="footer.terms">Terms &amp; EULA</a></li>
+              <li><a href="/impressum/" data-i18n="footer.impressum">Impressum</a></li>
               <li><a href="mailto:support@minderline.com">support@minderline.com</a></li>
             </ul>
           </div>
         </div>
         <div class="footer-bottom">
           <span>© 2026 Minderline Software — Denis Minderlein</span>
-          <span>Made in Germany · Zero cookies &amp; zero trackers</span>
+          <span data-i18n="footer.madeIn">Made in Germany · Zero cookies &amp; zero trackers</span>
         </div>
       </div>
     </footer>
+    <script src="/i18n.js"></script>
     <script src="/site.js"></script>
   </body>
 </html>
