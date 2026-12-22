@@ -30,11 +30,8 @@
         </a>
         <nav class="nav" aria-label="Primary">
           <a href="/#products" aria-current="page" data-i18n="nav.products">Products</a>
-          <a href="/jira-exporter/" data-i18n="nav.jiraDocs">Jira Exporter Docs</a>
+          <a href="/jira-exporter/" data-i18n="nav.docs">Docs</a>
           <a href="/support/" data-i18n="nav.support">Support</a>
-          <a href="/privacy/" data-i18n="nav.privacy">Privacy</a>
-          <a href="/terms/" data-i18n="nav.terms">Terms</a>
-          <a href="/impressum/" data-i18n="nav.impressum">Impressum</a>
           <div class="lang-switch" role="group" aria-label="Language">
             <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
             <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
@@ -303,7 +300,7 @@
                   </table>
                 </div>
                 <div class="ts-summary-bar">
-                  <span class="ts-total-label" data-i18n="preview.tsTotalLabel">Total billable worklogs (3 entries · Title stays “Timesheet”, never an invoice)</span>
+                  <span class="ts-total-label" data-i18n="preview.tsTotalLabel">Total billable worklogs (3 entries · Net amount)</span>
                   <span class="ts-total-amount" data-i18n="preview.tsTotalAmount">21.75 h · €2,610.00</span>
                 </div>
                 <div class="ts-sign-row">
@@ -314,6 +311,21 @@
             </div>
           </div>
         </div>
+          <div class="sample-bar">
+            <div class="sample-bar-copy" data-i18n-html="samples.copy">
+              <strong>Download real sample exports</strong> · Fictional example data
+            </div>
+            <div class="sample-bar-actions">
+              <a class="btn-sample" href="/samples/jira-export-sample.xlsx" download>
+                <span class="sample-dot" aria-hidden="true"></span>
+                <span data-i18n="samples.xlsx">Download Sample .xlsx</span>
+              </a>
+              <a class="btn-sample" href="/samples/jira-report-sample.pdf" download>
+                <span class="sample-dot sample-dot-blue" aria-hidden="true"></span>
+                <span data-i18n="samples.pdf">Download Sample .pdf</span>
+              </a>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -406,6 +418,60 @@
                 <a class="btn btn-secondary" href="/support/#deckpress" data-i18n="home.dpCta">Support &amp; Info</a>
               </div>
             </article>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section" id="why-minderline">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="why.eyebrow">Why Minderline</p>
+            <h2 data-i18n="why.h2">One lean Forge app instead of three separate cloud add-ons.</h2>
+            <p data-i18n="why.lead">How Minderline Clean Exporter compares to typical legacy and external cloud exporters.</p>
+          </div>
+          <div class="compare-card" aria-label="Comparison: Minderline Clean Exporter vs. Typical Legacy / Cloud Exporters">
+            <div class="compare-head">
+              <span data-i18n="why.colFeature">Criteria</span>
+              <span class="col-ours" data-i18n="why.colOurs">Minderline Clean Exporter</span>
+              <span data-i18n="why.colLegacy">Typical Legacy / Cloud Exporters</span>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-dim" data-i18n="why.r1Dim">All-in-One Formats</div>
+              <div class="compare-cell compare-ours">
+                <span class="compare-cell-label" data-i18n="why.colOurs">Minderline Clean Exporter</span>
+                <span data-i18n="why.r1Ours">Excel (.xlsx), branded PDF (.pdf), Word (.docx), and client timesheets in one app.</span>
+              </div>
+              <div class="compare-cell compare-legacy">
+                <span class="compare-cell-label" data-i18n="why.colLegacy">Typical Legacy / Cloud Exporters</span>
+                <span data-i18n="why.r1Legacy">Often requires paying for 2–3 separate apps for Excel, PDF, and timesheets.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-dim" data-i18n="why.r2Dim">Security &amp; Architecture</div>
+              <div class="compare-cell compare-ours">
+                <span class="compare-cell-label" data-i18n="why.colOurs">Minderline Clean Exporter</span>
+                <span data-i18n="why.r2Ours">100% Runs on Atlassian (native Forge, zero external servers, zero data egress).</span>
+              </div>
+              <div class="compare-cell compare-legacy">
+                <span class="compare-cell-label" data-i18n="why.colLegacy">Typical Legacy / Cloud Exporters</span>
+                <span data-i18n="why.r2Legacy">External cloud converters that process Jira data off-platform.</span>
+              </div>
+            </div>
+
+            <div class="compare-row">
+              <div class="compare-dim" data-i18n="why.r3Dim">Pricing</div>
+              <div class="compare-cell compare-ours">
+                <span class="compare-cell-label" data-i18n="why.colOurs">Minderline Clean Exporter</span>
+                <span data-i18n="why.r3Ours">Transparent and fair — free for up to 10 users, predictable tiers above.</span>
+              </div>
+              <div class="compare-cell compare-legacy">
+                <span class="compare-cell-label" data-i18n="why.colLegacy">Typical Legacy / Cloud Exporters</span>
+                <span data-i18n="why.r3Legacy">Expensive per-format add-ons that quickly stack up.</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

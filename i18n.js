@@ -5,6 +5,7 @@
   var DE = {
     /* Shared Navigation & Footer */
     "nav.products": "Produkte",
+    "nav.docs": "Doku",
     "nav.jiraDocs": "Jira-Exporter-Doku",
     "nav.support": "Support",
     "nav.supportContact": "Support & Kontakt",
@@ -80,10 +81,33 @@
     "preview.tsNote1": "SSO-Callback-Sicherheitsprüfung & Deployment",
     "preview.tsNote2": "Umsetzung der Excel- & PDF-Exportvorlagen",
     "preview.tsNote3": "PDF-Branding-Kopfzeile & Qualitätssicherung",
-    "preview.tsTotalLabel": "Abrechenbare Arbeitsprotokolle gesamt (3 Einträge · Titel bleibt „Stundennachweis“, keine Rechnung)",
+    "preview.tsTotalLabel": "Summe abrechenbare Zeiten (3 Einträge · Netto)",
     "preview.tsTotalAmount": "21,75 h · 2.610,00 €",
     "preview.tsSignLeft": "Freigabe / Unterschrift Kunde",
     "preview.tsSignRight": "Ort & Datum",
+
+
+    /* Sample Export Downloads */
+    "samples.copy": "<strong>Echte Beispieldateien herunterladen</strong> · Fiktive Musterdaten",
+    "samples.xlsx": "Beispiel-.xlsx laden",
+    "samples.pdf": "Beispiel-.pdf laden",
+
+    /* Why Minderline Comparison Block */
+    "why.eyebrow": "Warum Minderline",
+    "why.h2": "Eine schlanke Forge-App statt drei getrennter Cloud-Add-ons.",
+    "why.lead": "Direkter Vergleich zwischen Minderline Clean Exporter und typischen Legacy- oder externen Cloud-Exportern.",
+    "why.colFeature": "Kriterium",
+    "why.colOurs": "Minderline Clean Exporter",
+    "why.colLegacy": "Typische Legacy- / Cloud-Exporter",
+    "why.r1Dim": "All-in-One-Formate",
+    "why.r1Ours": "Excel (.xlsx), gebrandetes PDF (.pdf), Word (.docx) und Kunden-Stundennachweise in einer einzigen App.",
+    "why.r1Legacy": "Oft 2–3 separate kostenpflichtige Apps für Excel, PDF und Zeiterfassung erforderlich.",
+    "why.r2Dim": "Sicherheit & Architektur",
+    "why.r2Ours": "100 % Runs on Atlassian (natives Forge, keine externen Server, kein Datenabfluss).",
+    "why.r2Legacy": "Externe Cloud-Server verarbeiten Ihre Jira-Daten außerhalb der Atlassian-Plattform.",
+    "why.r3Dim": "Preisgestaltung",
+    "why.r3Ours": "Transparent und fair — kostenlos bis 10 Nutzer, planbare Staffeln darüber.",
+    "why.r3Legacy": "Teure Einzel-Add-ons pro Format, deren Lizenzkosten sich schnell summieren.",
 
     /* Homepage */
     "home.pillRuns": '<span class="pill-dot"></span>Runs on Atlassian',

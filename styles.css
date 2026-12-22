@@ -1888,3 +1888,170 @@ code {
     display: none;
   }
 }
+
+
+/* ==========================================================================
+   Sample Export Download Strip & "Why Minderline" Comparison Block
+   ========================================================================== */
+
+.sample-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding: 13px 16px;
+  border-radius: var(--radius-md);
+  background: rgba(13, 17, 23, 0.85);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--sheen-top);
+}
+
+.sample-bar-copy {
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+}
+
+.sample-bar-copy strong {
+  color: var(--ink-primary);
+}
+
+.sample-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-sample {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #E2E8F0;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--border-medium);
+  padding: 8px 13px;
+  border-radius: 9px;
+  box-shadow: var(--sheen-top);
+  white-space: nowrap;
+}
+
+.btn-sample:hover {
+  color: #FFFFFF;
+  background: rgba(59, 130, 246, 0.14);
+  border-color: rgba(99, 102, 241, 0.48);
+  transform: translateY(-1px);
+}
+
+.btn-sample .sample-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  flex-shrink: 0;
+}
+
+.btn-sample .sample-dot-blue {
+  background: var(--accent-blue);
+}
+
+/* --- Why Minderline Comparison Card --- */
+
+.compare-card {
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, rgba(17, 22, 34, 0.92) 0%, rgba(13, 17, 23, 0.96) 100%);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--sheen-top), 0 18px 44px -22px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+}
+
+.compare-head {
+  display: none;
+}
+
+.compare-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.compare-row:last-child {
+  border-bottom: 0;
+}
+
+.compare-dim {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: -0.01em;
+}
+
+.compare-cell {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  padding: 11px 13px;
+  border-radius: 10px;
+}
+
+.compare-cell-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+
+.compare-ours {
+  background: rgba(16, 185, 129, 0.09);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  color: #ECFDF5;
+}
+
+.compare-ours .compare-cell-label {
+  color: #6EE7B7;
+}
+
+.compare-legacy {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  color: var(--ink-secondary);
+}
+
+.compare-legacy .compare-cell-label {
+  color: var(--ink-muted);
+}
+
+@media (min-width: 780px) {
+  .compare-head {
+    display: grid;
+    grid-template-columns: 0.85fr 1.25fr 1fr;
+    gap: 16px;
+    padding: 14px 22px;
+    background: rgba(255, 255, 255, 0.03);
+    border-bottom: 1px solid var(--border-subtle);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+  }
+  .compare-head .col-ours {
+    color: #6EE7B7;
+  }
+  .compare-row {
+    grid-template-columns: 0.85fr 1.25fr 1fr;
+    gap: 16px;
+    align-items: center;
+    padding: 16px 22px;
+  }
+  .compare-cell-label {
+    display: none;
+  }
+}
